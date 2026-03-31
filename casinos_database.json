@@ -1,0 +1,2828 @@
+{
+  "_metadata": {
+    "version": "2.0",
+    "last_updated": "2026-03-24",
+    "total_casinos": 9,
+    "total_provinces_covered": [
+      "CABA",
+      "Chubut",
+      "Córdoba",
+      "Entre Ríos",
+      "Jujuy",
+      "La Pampa",
+      "La Rioja",
+      "Mendoza",
+      "Misiones",
+      "Neuquén",
+      "Prov. Buenos Aires",
+      "Río Negro",
+      "Salta",
+      "Santa Cruz",
+      "Santa Fe",
+      "Tierra del Fuego"
+    ],
+    "data_sources": {
+      "primary": "Scraping directo de sitios .bet.ar con Claude in Chrome",
+      "crosscheck": "bolavip.com, lapaginamillonaria.com, apuestivas.com, goal.com, theplayoffs.news, scatter.com.ar, argentinacasinos.com, topmercato.com, casino-mundo.com",
+      "verification": "7 conflictos detectados y resueltos (3 en fase 1, 4 en fase 2). 3 errores de afiliados confirmados en PlayUZU. 1 corrección wagering Bplay (x2.5→x52.5)."
+    },
+    "notes": "Datos verificados al 24/03/2026. Casinos 1-5 scrapeados 18/03, casinos 6-9 scrapeados 24/03. PlayUZU completado con PDF. EasyBet sin cobertura de afiliados (fuente única: scraping directo)."
+  },
+  "casinos": [
+    {
+      "id": "betano",
+      "name": "Betano",
+      "slug": "betano-review",
+      "domain": "betano.bet.ar",
+      "operator_group": "Kaizen Gaming International Ltd.",
+      "logo": null,
+      "regions": [
+        {
+          "region_id": "betano-pba",
+          "province": "Prov. Buenos Aires",
+          "subdomain": "betano.bet.ar",
+          "url": "https://www.betano.bet.ar/",
+          "operator_local": "Insipia LTD., Sucursal Argentina - Atlantica de Juegos S.A. - Unión Transitoria",
+          "address": "Calle Chivilcoy, 25 de Mayo N.º 60, Provincia de Buenos Aires",
+          "license": {
+            "regulator": "Instituto Provincial de Loterías y Casinos de Buenos Aires",
+            "resolution": "N.º 16-IPLYCMGGP-2024 (10 de enero de 2024)",
+            "valid_from": "2020-12-29",
+            "valid_until": "2035-12-29",
+            "status": "activa"
+          },
+          "responsible_gambling_helpline": "0800-444-4000 (Lotería Provincial de Buenos Aires)",
+          "payments_deposit": [
+            {
+              "name": "Mercado Pago (Billetera)",
+              "min": 500,
+              "max": 700000,
+              "fee": "Gratis",
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Tarjeta de Débito",
+              "min": 500,
+              "max": 2000000,
+              "fee": "Gratis",
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "DEBIN",
+              "min": 500,
+              "max": 1500000,
+              "fee": "Gratis",
+              "speed": "Normalmente 24 horas"
+            },
+            {
+              "name": "CVU/Alias",
+              "min": 500,
+              "max": 1500000,
+              "fee": "Gratis",
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Cupón de Pago (Pago Fácil / RapiPago)",
+              "min": 500,
+              "max": 500000,
+              "fee": "Gratis",
+              "speed": "Normalmente 24 horas"
+            },
+            {
+              "name": "Apple Pay",
+              "min": 500,
+              "max": 2000000,
+              "fee": "Gratis",
+              "speed": "Instantáneo"
+            }
+          ],
+          "payments_withdrawal": [
+            {
+              "name": "Transferencia CBU/CVU/Alias",
+              "min": 500,
+              "max": 9500000,
+              "speed": "Normalmente 30 minutos",
+              "fee": null
+            },
+            {
+              "name": "Mercado Pago",
+              "min": 500,
+              "max": 4500000,
+              "speed": "Normalmente 30 minutos",
+              "fee": null
+            }
+          ],
+          "bonuses_regional": {
+            "sports_wagering": "x5 (bono + depósito)",
+            "sports_wagering_multiplier": 5,
+            "sports_min_odds": 1.8,
+            "casino_wagering": "x12.5",
+            "casino_wagering_multiplier": 12.5,
+            "no_deposit_codes": [
+              {
+                "code": "CONFIA",
+                "value": "$10.000 apuesta gratis + 100 giros gratis de $100",
+                "total": 20000
+              },
+              {
+                "code": "300GIROS",
+                "value": "300 giros gratis de $100 c/u",
+                "total": 30000
+              }
+            ]
+          }
+        },
+        {
+          "region_id": "betano-caba",
+          "province": "CABA",
+          "subdomain": "caba.betano.bet.ar",
+          "url": "https://caba.betano.bet.ar/",
+          "operator_local": "Insipia Ltd., S.E., sucursal local de Insipia LTD (Malta)",
+          "address": "Rivadavia 256, Piso 7, Ciudad de Mendoza (sede social)",
+          "license": {
+            "regulator": "LOTBA (Lotería de la Ciudad de Buenos Aires)",
+            "resolution": "RESDI-2024-29-GCABA-LOTBA (25 de septiembre de 2024)",
+            "valid_from": null,
+            "valid_until": null,
+            "status": "activa"
+          },
+          "responsible_gambling_helpline": "0800-666-6006",
+          "responsible_gambling_web": "saberjugar.gob.ar",
+          "payments_deposit": [
+            {
+              "name": "Mercado Pago (Billetera)",
+              "min": 500,
+              "max": 700000,
+              "fee": "Gratis",
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Mercado Pago Tarjeta Crédito/Débito",
+              "min": 500,
+              "max": 700000,
+              "fee": "Gratis",
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "DEBIN",
+              "min": 500,
+              "max": 1500000,
+              "fee": "Gratis",
+              "speed": "30 minutos"
+            },
+            {
+              "name": "CVU/Alias",
+              "min": 500,
+              "max": 1500000,
+              "fee": "Gratis",
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Cupón de Pago (Pago Fácil / RapiPago)",
+              "min": 500,
+              "max": 500000,
+              "fee": "Gratis",
+              "speed": "Normalmente 24 horas"
+            }
+          ],
+          "payments_withdrawal": [
+            {
+              "name": "Transferencia CBU/CVU/Alias",
+              "min": 500,
+              "max": 9500000,
+              "speed": "Normalmente 30 minutos",
+              "fee": null
+            }
+          ],
+          "bonuses_regional": {
+            "sports_wagering": "x5 (bono + depósito)",
+            "sports_wagering_multiplier": 5,
+            "sports_min_odds": 1.8,
+            "casino_wagering": "x12.5 a x15 (según bono)",
+            "casino_wagering_multiplier_range": [
+              12.5,
+              15
+            ],
+            "no_deposit_codes": [
+              {
+                "code": "MEGA",
+                "value": "$20.000 apuesta gratis + $15.000 en giros gratis",
+                "total": 35000
+              },
+              {
+                "code": "DARIO",
+                "value": "300 giros gratis",
+                "total": 30000
+              },
+              {
+                "code": "CONFIA",
+                "value": "$10.000 apuesta gratis + 100 giros gratis",
+                "total": 20000
+              }
+            ]
+          }
+        },
+        {
+          "region_id": "betano-mza",
+          "province": "Mendoza",
+          "subdomain": "mza.betano.bet.ar",
+          "url": "https://mza.betano.bet.ar/",
+          "operator_local": "Insipia Ltd, Sucursal Argentina – Desarrollos Maipú S.A. – U.T.E.",
+          "address": "Lateral Sur Emilio Civit 791, esq. Maza, Maipú, Mendoza",
+          "license": {
+            "regulator": "Instituto Provincial de Juegos y Casinos de la Provincia de Mendoza (IPJyC)",
+            "resolution": "N.º 414/2024 (28 de junio de 2024)",
+            "valid_from": "2023-04-12",
+            "valid_until": "2033-04-12",
+            "status": "activa"
+          },
+          "responsible_gambling_helpline": "261-424-7536",
+          "responsible_gambling_web": "mendoza.gov.ar/juegosycasinos/juego-responsable/",
+          "payments_deposit": [
+            {
+              "name": "Mercado Pago (Billetera)",
+              "min": 500,
+              "max": 700000,
+              "fee": "Gratis",
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Mercado Pago Tarjeta Crédito/Débito",
+              "min": 500,
+              "max": 700000,
+              "fee": "Gratis",
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "DEBIN",
+              "min": 500,
+              "max": 700000,
+              "fee": "Gratis",
+              "speed": "30 minutos"
+            },
+            {
+              "name": "CVU/Alias",
+              "min": 500,
+              "max": 1500000,
+              "fee": "Gratis",
+              "speed": "Instantáneo"
+            }
+          ],
+          "payments_withdrawal": [
+            {
+              "name": "Transferencia CBU/CVU/Alias",
+              "min": 500,
+              "max": 9500000,
+              "speed": "Normalmente 30 minutos",
+              "fee": null
+            }
+          ],
+          "bonuses_regional": {
+            "sports_wagering": "x3 o x5 (según tipo de bono)",
+            "sports_wagering_multiplier_range": [
+              3,
+              5
+            ],
+            "sports_min_odds": 1.65,
+            "sports_min_odds_note": "La cuota mín. más baja de todos los casinos (1.65 vs 1.80 en otras regiones)",
+            "casino_wagering": "Proporción 1:1 + condición de retiro específica",
+            "no_deposit_codes": [
+              {
+                "code": "DARIO",
+                "value": "300 giros gratis",
+                "total": 30000
+              },
+              {
+                "code": "CONFIA",
+                "value": "$10.000 apuesta gratis + 100 giros gratis",
+                "total": 20000
+              }
+            ]
+          }
+        }
+      ],
+      "bonuses_shared": {
+        "sports": {
+          "description": "100% del primer depósito hasta $500.000 ARS",
+          "amount_max": 500000,
+          "min_deposit": 1000,
+          "days": 30,
+          "wagering_varies_by_region": true,
+          "wagering_summary": "PBA/CABA: x5 cuota 1.80. Mendoza: x3-x5 cuota 1.65.",
+          "restrictions": "Solo apuestas deportivas y virtuales. SuperCuotas no cuentan. Skrill/Neteller no elegibles. Cash Out no cuenta. Apuestas 50/50 saldo real y bono.",
+          "additional_promo_codes": [
+            "SUPERVIP",
+            "BOLAVIP ($20.000 apuesta gratis extra)"
+          ],
+          "verified_date": "2026-03-18"
+        },
+        "casino": {
+          "description": "100% del primer depósito (hasta ~$50.000 ARS según referencia en app)",
+          "amount_max": 50000,
+          "free_spins": 300,
+          "free_spins_games": "Gates of Olympus, 5 Lions Megaways, Sugar Rush, Sweet Bonanza (Pragmatic Play)",
+          "wagering_varies_by_region": true,
+          "wagering_summary": "PBA: x12.5. CABA: x12.5-x15. Mendoza: proporción 1:1 + condición retiro.",
+          "days": 60,
+          "max_bet_with_bonus": 5000,
+          "verified_date": "2026-03-18"
+        }
+      },
+      "certifications": [
+        "ISO/IEC 27001",
+        "GLI",
+        "IBIA",
+        "SecureTrust Trusted Commerce"
+      ],
+      "games": {
+        "total_count": 1800,
+        "total_count_note": "Estimado sumando categorías (datos de PBA).",
+        "breakdown": {
+          "slots": 1711,
+          "table_games": 45,
+          "jackpots": 97,
+          "crash_games": 13,
+          "buy_bonus": 567,
+          "live_casino_evolution": 102,
+          "game_shows": 17
+        },
+        "types": {
+          "slots": true,
+          "roulette": true,
+          "blackjack": true,
+          "baccarat": true,
+          "live_casino": true,
+          "sports_betting": true,
+          "poker": false,
+          "bingo": false,
+          "virtual_sports": true,
+          "crash_games": true,
+          "game_shows": true,
+          "other": null
+        },
+        "providers": [
+          {
+            "name": "Pragmatic Play",
+            "count": 429
+          },
+          {
+            "name": "Red Tiger",
+            "count": 290
+          },
+          {
+            "name": "Playtech",
+            "count": 138
+          },
+          {
+            "name": "Wizard Games",
+            "count": 133
+          },
+          {
+            "name": "NetEnt",
+            "count": 106
+          },
+          {
+            "name": "Evolution",
+            "count": 102
+          },
+          {
+            "name": "Amusnet",
+            "count": 95
+          },
+          {
+            "name": "iSoftBet",
+            "count": 87
+          },
+          {
+            "name": "Ainsworth",
+            "count": 78
+          },
+          {
+            "name": "Red Rake",
+            "count": 70
+          },
+          {
+            "name": "OneTouch",
+            "count": 41
+          },
+          {
+            "name": "CT Interactive",
+            "count": 38
+          },
+          {
+            "name": "ELK",
+            "count": 36
+          },
+          {
+            "name": "NoLimit City",
+            "count": 36
+          },
+          {
+            "name": "Big Time Gaming",
+            "count": 35
+          },
+          {
+            "name": "Hacksaw Gaming",
+            "count": 35
+          },
+          {
+            "name": "Games Global",
+            "count": 27
+          },
+          {
+            "name": "Novomatic",
+            "count": 26
+          },
+          {
+            "name": "Light & Wonder",
+            "count": 11
+          },
+          {
+            "name": "Ezugi",
+            "count": null
+          }
+        ],
+        "rtp_info": "Filtro 'RTP Alto' con 878 juegos. No se muestran porcentajes específicos sin iniciar sesión."
+      },
+      "app": {
+        "android": true,
+        "ios": true,
+        "download_url": "https://www.betano.bet.ar/celular/",
+        "note": "Premiada como Mejor Casa de Apuestas Deportivas en EGR Awards"
+      },
+      "support": {
+        "live_chat": true,
+        "live_chat_note": "En CABA y Mendoza hay botón flotante visible; en PBA acceso vía Centro de Ayuda",
+        "email": "ayuda@betano.bet.ar",
+        "phone": "+54 11 3986 3659",
+        "whatsapp": false,
+        "contact_form": true,
+        "hours": null,
+        "help_center": "betanoba.zendesk.com (compartido entre regiones)",
+        "social_media": [
+          "Facebook",
+          "Instagram",
+          "LinkedIn",
+          "X",
+          "YouTube"
+        ]
+      },
+      "provinces": [
+        "Prov. Buenos Aires",
+        "CABA",
+        "Mendoza"
+      ],
+      "responsible_gambling": {
+        "self_exclusion": true,
+        "deposit_limits": true,
+        "session_alerts": true,
+        "reality_checks": true,
+        "self_assessment_test": true,
+        "minor_protection": true,
+        "helplines_by_region": {
+          "Prov. Buenos Aires": "0800-444-4000",
+          "CABA": "0800-666-6006",
+          "Mendoza": "261-424-7536"
+        },
+        "external_resources": [
+          "Gamblers Anonymous",
+          "Gambling Therapy",
+          "saberjugar.gob.ar",
+          "loteria.gba.gov.ar/juego-responsable",
+          "mendoza.gov.ar/juegosycasinos/juego-responsable/"
+        ]
+      },
+      "rating": null,
+      "highlights": null,
+      "pros": null,
+      "cons": null,
+      "verdict": null,
+      "review": null,
+      "meta_description": null,
+      "scraped_date": "2026-03-18",
+      "crosscheck_date": "2026-03-18",
+      "crosscheck_status": "verified",
+      "last_editorial_update": null
+    },
+    {
+      "id": "bet365",
+      "name": "bet365",
+      "slug": "bet365-review",
+      "domain": "bet365.bet.ar",
+      "operator_group": "Hillside (New Media Malta) PLC",
+      "logo": null,
+      "regions": [
+        {
+          "region_id": "bet365-pba",
+          "province": "Prov. Buenos Aires",
+          "subdomain": "bet365.bet.ar",
+          "url": "https://www.bet365.bet.ar/",
+          "operator_local": "Hillside (New Media Malta) PLC Sucursal Argentina – Pasteko S.A.",
+          "cuit": "30-71703546-8",
+          "address": "Luis García 695, Piso 9, Tigre, Provincia de Buenos Aires",
+          "license": {
+            "regulator": "Instituto Provincial de Lotería y Casinos de la Provincia de Buenos Aires",
+            "resolution": null,
+            "valid_from": null,
+            "valid_until": null,
+            "status": "activa"
+          },
+          "payments_deposit": [
+            {
+              "name": "Mercado Pago",
+              "min": 500,
+              "max": 700000,
+              "fee": null,
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Visa/Mastercard/Electron/Maestro (Débito)",
+              "min": 500,
+              "max": 2000000,
+              "fee": null,
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "AstroPay",
+              "min": 500,
+              "max": 1000000,
+              "fee": null,
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Apple Pay",
+              "min": 500,
+              "max": 2000000,
+              "fee": null,
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Pago Fácil",
+              "min": 800,
+              "max": 50000,
+              "fee": null,
+              "speed": "Instantáneo"
+            }
+          ],
+          "payments_withdrawal": [
+            {
+              "name": "Transferencia Bancaria",
+              "min": 500,
+              "max": 950000,
+              "speed": "1-2 días laborables",
+              "fee": null
+            },
+            {
+              "name": "AstroPay",
+              "min": 500,
+              "max": 1000000,
+              "speed": "1-4 horas",
+              "fee": null
+            }
+          ],
+          "bonuses_regional": null
+        },
+        {
+          "region_id": "bet365-caba",
+          "province": "CABA",
+          "subdomain": "bet365.bet.ar",
+          "url": "https://www.bet365.bet.ar/",
+          "operator_local": "Hillside (New Media Malta) PLC Sucursal Argentina - GGSS S.A.",
+          "cuit": "30-71730754-9",
+          "address": "Tucumán 1, Piso 4, Ciudad Autónoma de Buenos Aires",
+          "license": {
+            "regulator": "Lotería de la Ciudad de Buenos Aires (LOTBA)",
+            "resolution": "DI-2022-103-GCABA-LOTBA",
+            "valid_from": null,
+            "valid_until": null,
+            "status": "activa"
+          },
+          "payments_deposit": [
+            {
+              "name": "Mercado Pago",
+              "min": 500,
+              "max": 700000,
+              "fee": null,
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Visa/Mastercard/Electron/Maestro (Débito)",
+              "min": 500,
+              "max": 2000000,
+              "fee": null,
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Visa/Mastercard (Crédito)",
+              "min": 500,
+              "max": 2000000,
+              "fee": null,
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "AstroPay",
+              "min": 500,
+              "max": 1000000,
+              "fee": null,
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Apple Pay",
+              "min": 500,
+              "max": 2000000,
+              "fee": null,
+              "speed": "Instantáneo"
+            },
+            {
+              "name": "Transferencia Bancaria",
+              "min": 10000,
+              "max": 1000000,
+              "fee": null,
+              "speed": "2-10 días laborables"
+            }
+          ],
+          "payments_withdrawal": [
+            {
+              "name": "Transferencia Bancaria",
+              "min": 500,
+              "max": 950000,
+              "speed": "1-2 días laborables",
+              "fee": null
+            },
+            {
+              "name": "AstroPay",
+              "min": 500,
+              "max": 1000000,
+              "speed": "1-4 horas",
+              "fee": null
+            }
+          ],
+          "bonuses_regional": null
+        }
+      ],
+      "bonuses_shared": {
+        "sports": {
+          "description": "100% del depósito hasta $200.000 ARS",
+          "amount_max": 200000,
+          "extra": null,
+          "min_deposit": 2000,
+          "wagering": "x5 (sobre depósito elegible)",
+          "wagering_multiplier": 5,
+          "min_odds": 1.8,
+          "min_bet_amount": 25000,
+          "days": 30,
+          "activation_window": "7 días desde el depósito",
+          "promo_code": null,
+          "restrictions": "Solo para nuevos clientes registrados desde 15/10/2025. Disponible en deportes y mercados de selección.",
+          "verified_date": "2026-03-18"
+        },
+        "casino": {
+          "description": "Sol y Reembolso: 10% de reembolso hasta $50.000 ARS",
+          "type": "cashback",
+          "amount_max": 50000,
+          "cashback_percentage": 10,
+          "free_spins": null,
+          "free_spins_games": null,
+          "min_deposit": 10000,
+          "wagering": null,
+          "wagering_multiplier": null,
+          "days": null,
+          "promo_period": "30/01/2026 - 22/03/2026",
+          "eligible_games": "Flaming Bisons, Pharaohs, Swords, Magic Pots, Big Bamboo, Big Bite, Big Bite Push Ways, Boss Bear, Dino P.D., Dinopolis, Fat Santa, Fire Hopper, Jammin Jars, Jammin Jars 2, Mad Blast, Mystery Museum, Mystery of the Nile, Razor Returns, Razor Shark, Razor Ways, Retro Sweets, Retro Tapes, The Grand Show, Wild Swarm 2",
+          "note": "Es un reembolso temporal, no un bono clásico de bienvenida. Se acredita en 72hs con 3 días para solicitarlo.",
+          "verified_date": "2026-03-18"
+        },
+        "no_deposit": {
+          "available": false,
+          "description": null,
+          "verified_date": "2026-03-18"
+        }
+      },
+      "certifications": null,
+      "games": {
+        "total_count": 1000,
+        "total_count_note": "Estimado: 1.000+ juegos. Catálogo con scroll infinito, número exacto no visible.",
+        "breakdown": null,
+        "types": {
+          "slots": true,
+          "roulette": true,
+          "blackjack": true,
+          "baccarat": true,
+          "live_casino": true,
+          "sports_betting": true,
+          "poker": true,
+          "bingo": true,
+          "virtual_sports": false,
+          "crash_games": true,
+          "game_shows": false,
+          "other": "Arcade (Spaceman, FlyX, Red Baron)"
+        },
+        "casino_categories": [
+          "Casino en vivo",
+          "Tragamonedas",
+          "Arcade",
+          "Mesa y cartas",
+          "Póker",
+          "Bingo",
+          "Todos"
+        ],
+        "sports_count": 40,
+        "sports_count_note": "~35-40 deportes incluyendo fútbol, tenis, básquet, F1, eSports, UFC/MMA, surf, vela, sumo y más",
+        "providers": [
+          {
+            "name": "Pragmatic Play",
+            "count": null
+          },
+          {
+            "name": "Push Gaming",
+            "count": null
+          },
+          {
+            "name": "Microgaming",
+            "count": null
+          },
+          {
+            "name": "bet365 (exclusivos)",
+            "count": null
+          }
+        ],
+        "providers_note": "Lista parcial — Chrome no pudo identificar todos los proveedores del catálogo con scroll infinito",
+        "rtp_info": null
+      },
+      "app": {
+        "android": null,
+        "ios": null,
+        "download_url": null,
+        "note": "No se extrajo info de app en esta sesión de scraping"
+      },
+      "support": {
+        "live_chat": true,
+        "live_chat_hours": "24/7",
+        "email": null,
+        "email_note": "Solo formulario web, no dirección de email directa",
+        "contact_form": true,
+        "phone": null,
+        "whatsapp": false,
+        "hours": "24/7 (chat en vivo)",
+        "postal_address_uk": "bet365 House, Media Way, Stoke-on-Trent, Staffordshire, ST1 5SZ, Reino Unido",
+        "postal_address_ar": "BINGO BEGUI II, Av. Calchaquí esq. 5, Cruce de Varela, CP 1884, Argentina (para reclamos)",
+        "social_media": null
+      },
+      "provinces": [
+        "Prov. Buenos Aires",
+        "CABA"
+      ],
+      "responsible_gambling": {
+        "self_exclusion": true,
+        "deposit_limits": null,
+        "deposit_limits_note": "No visible sin estar registrado. Posiblemente disponible desde el panel de usuario.",
+        "session_alerts": null,
+        "session_alerts_note": "No encontrado en contenido público del sitio",
+        "reality_checks": null,
+        "self_assessment_test": null,
+        "minor_protection": null,
+        "helplines_by_region": {
+          "general": "0800-444-4000 (Programa de Prevención y Asistencia al Juego Compulsivo, Lotería de la Provincia)"
+        },
+        "disclaimer": "El juego compulsivo es perjudicial para la salud",
+        "external_resources": null
+      },
+      "rating": null,
+      "highlights": null,
+      "pros": null,
+      "cons": null,
+      "verdict": null,
+      "review": null,
+      "meta_description": null,
+      "scraped_date": "2026-03-18",
+      "last_editorial_update": null,
+      "crosscheck_date": "2026-03-18",
+      "crosscheck_status": "verified"
+    },
+    {
+      "id": "codere",
+      "name": "Codere",
+      "slug": "codere-review",
+      "domain": "codere.bet.ar",
+      "operator_group": "Codere Online Argentina S.A.",
+      "logo": null,
+      "sponsorships": [
+        "Real Madrid (oficial)",
+        "Rayados de Monterrey"
+      ],
+      "regions": [
+        {
+          "region_id": "codere-caba",
+          "province": "CABA",
+          "subdomain": "codere.bet.ar",
+          "url": "https://www.codere.bet.ar/",
+          "operator_local": "CODERE ONLINE ARGENTINA S.A.",
+          "cuit": "30-71772632-0",
+          "address": "Reconquista 1088, Piso 7, Ciudad Autónoma de Buenos Aires",
+          "license": {
+            "regulator": "LOTBA (Lotería de la Ciudad de Buenos Aires)",
+            "resolution": "DI-2021-238-GCABA-LOTBA y DI-2023-359-GCABA-LOTBA",
+            "valid_from": null,
+            "valid_until": null,
+            "status": "activa"
+          },
+          "geo_restriction": "Solo se puede apostar estando físicamente en la Ciudad Autónoma de Buenos Aires",
+          "bonuses_regional": {
+            "sports": {
+              "description": "100% del primer depósito hasta $350.000 en freebets",
+              "amount_max": 350000,
+              "type": "freebets",
+              "min_deposit": 1000,
+              "wagering": "Apostar el 100% del depósito a cuota mínima 2.50 (simples o combinadas)",
+              "wagering_note": "No es wagering clásico (multiplicador). Hay que apostar el total del depósito a cuota mín. 2.50 para liberar las freebets.",
+              "min_odds": 2.5,
+              "days": 30,
+              "promo_code": null,
+              "freebet_structure": "Se otorgan a la baja en incrementos. Ej: depósito $7.500 = $7.000 en freebets. Depósito $175.000 = $170.000 máximo.",
+              "freebet_rules": "Cuota mín. 2.00 para usar freebets. Validez 7 días. Solo ganancia neta. Si se solicita cobro durante el período, el bono se invalida.",
+              "freebet_delivery": "Máximo 3 días después de cumplir condiciones",
+              "restrictions": "No aplica con Cuotas Especiales ni Player Props. No se cuentan tickets con más de una apuesta. No compatible con otras ofertas.",
+              "period_start": "2026-01-07",
+              "verified_date": "2026-03-18"
+            }
+          },
+          "casino_promotions": [
+            {
+              "name": "Lucky Rush",
+              "type": "tournament",
+              "prize": "Hasta $8.500.000.000 según ranking semanal",
+              "period": "06/03/2026 - 14/01/2027"
+            },
+            {
+              "name": "Drops & Wins (Pragmatic Play)",
+              "type": "tournament",
+              "prize": "$12.500.000.000 en premios semanales, hasta 100.000x la apuesta",
+              "period": "04/03/2026 - 03/03/2027"
+            },
+            {
+              "name": "Juego de la Semana",
+              "type": "featured_game",
+              "current": "4 Crazy Cluckers",
+              "period": "16/03/2026 - 22/03/2026"
+            },
+            {
+              "name": "Ranking Mundialista",
+              "type": "promotion",
+              "prize": "Viaje a ver la Selección en la Copa del Mundo",
+              "period": "17/03/2026 - 31/03/2026"
+            },
+            {
+              "name": "Fantasy Codere",
+              "type": "fantasy_sports",
+              "description": "Armá tu equipo de 15 jugadores y sumá puntos según rendimiento real"
+            }
+          ],
+          "payments_deposit": [
+            {
+              "name": "Mercado Pago",
+              "min": 500,
+              "max": null,
+              "fee": null,
+              "speed": null
+            },
+            {
+              "name": "Transferencia Bancaria",
+              "min": 500,
+              "max": null,
+              "fee": null,
+              "speed": "Depende del banco, día y horario"
+            }
+          ],
+          "payments_withdrawal": [
+            {
+              "name": "Transferencia Bancaria Instantánea (CBU)",
+              "min": null,
+              "max": null,
+              "speed": "Instantánea (una vez procesada)",
+              "fee": null
+            }
+          ],
+          "payments_notes": "Transferencias desde cuenta propia. No se aceptan cuentas ANSES/planes sociales. Primer retiro requiere KYC: DNI frente/dorso, justificante bancario, selfie.",
+          "games": {
+            "total_count": 850,
+            "total_count_note": "Estimado sumando categorías. Puede haber solapamiento entre secciones.",
+            "categories": [
+              "En Vivo",
+              "Casino",
+              "Slots",
+              "Nuevos",
+              "Video Bingo",
+              "Novedades"
+            ],
+            "tabs": [
+              "Deportes",
+              "Directo",
+              "Casino",
+              "Casino en Vivo",
+              "Slots de Salón"
+            ],
+            "breakdown": {
+              "en_vivo": 83,
+              "casino": 38,
+              "slots": 636,
+              "nuevos": 88,
+              "video_bingo": 5
+            },
+            "slots_de_salon": true,
+            "slots_de_salon_note": "Sección dedicada con slots clásicos estilo salón: Fu Frog, Dragon Year, Fairies Land, Diamond, Wild Mustang, Big Thunder, etc."
+          }
+        },
+        {
+          "region_id": "codere-mendoza",
+          "province": "Mendoza",
+          "subdomain": "m.mdz.codere.bet.ar",
+          "url": "https://m.mdz.codere.bet.ar/",
+          "operator_local": "CODERE ONLINE ARGENTINA S.A. - UNIÓN TRANSITORIA",
+          "cuit": "30-71840567-6",
+          "address": "Reconquista 1088, Piso 7, Ciudad Autónoma de Buenos Aires (sede social)",
+          "license": {
+            "regulator": "Instituto Provincial de Juegos y Casinos de la Provincia de Mendoza (IPJyC)",
+            "resolution": "Resolución N° 192/2023",
+            "valid_from": null,
+            "valid_until": null,
+            "status": "activa"
+          },
+          "geo_restriction": "Solo se puede apostar estando físicamente en la Provincia de Mendoza",
+          "bonuses_regional": {
+            "sports": {
+              "description": "100% del primer depósito hasta $200.000 en freebets",
+              "amount_max": 200000,
+              "type": "freebets",
+              "min_deposit": 1000,
+              "wagering": "Apostar el 100% del depósito a cuota mínima 2.50 (simples o combinadas)",
+              "min_odds": 2.5,
+              "days": 30,
+              "promo_code": null,
+              "freebet_structure": "Incrementos de $1.000 hasta depósito de $10.000. A partir de $10.000, monto fijo de $10.000. Máximo $170.000 en una única freebet.",
+              "freebet_rules": "Cuota mín. 2.00 para usar. Validez 7 días. Solo ganancia neta.",
+              "freebet_delivery": "Máximo 3 días después de cumplir condiciones",
+              "restrictions": "Mismas que CABA. No aplica Cuotas Especiales ni Player Props.",
+              "period_start": "2024-08-22",
+              "verified_date": "2026-03-18"
+            },
+            "cashback": {
+              "description": "Cashback Multideporte: 25% de pérdidas netas hasta $25.000 en freebets",
+              "type": "cashback",
+              "cashback_percentage": 25,
+              "amount_max": 25000,
+              "min_bet": 1000,
+              "min_odds": 2.0,
+              "period": "16/03/2026 - 22/03/2026",
+              "freebet_rules": "Cuota mín. 1.50 para usar. Validez 7 días.",
+              "freebet_delivery": "Máximo 3 días hábiles post período",
+              "verified_date": "2026-03-18"
+            }
+          },
+          "payments_deposit": [
+            {
+              "name": "Transferencia Bancaria",
+              "min": 500,
+              "max": null,
+              "fee": null,
+              "speed": "Hasta 48hs hábiles"
+            }
+          ],
+          "payments_deposit_bank_details": {
+            "cbu": "2590050910248404610091",
+            "cuit": "30718405676",
+            "titular": "CODERE ONLINE ARGENTINA UTE",
+            "concepto": "DNI + Nombre de usuario"
+          },
+          "payments_withdrawal": [
+            {
+              "name": "Transferencia Bancaria (manual por email)",
+              "min": null,
+              "max": null,
+              "speed": "Manual — enviar email con datos bancarios",
+              "fee": null
+            }
+          ],
+          "payments_withdrawal_email": "retirosmza@codere.com",
+          "payments_notes": "Mendoza mucho más limitado que CABA: solo transferencia bancaria para depósito (no Mercado Pago), y retiro manual por email. No cuentas ANSES.",
+          "games": {
+            "total_count": null,
+            "total_count_note": "Catálogo mucho más reducido que CABA. Solo 3 pestañas: Deportes, Directo, Casino.",
+            "tabs": [
+              "Deportes",
+              "Directo",
+              "Casino"
+            ],
+            "breakdown": null,
+            "note": "Se ven pocos juegos de casino (Fortune House, Football Studio, Instant Roulette en la captura). No tiene secciones separadas de Slots, Video Bingo ni Casino en Vivo."
+          }
+        }
+      ],
+      "bonuses_shared": {
+        "no_deposit": {
+          "available": false,
+          "note": "No se encontró bono sin depósito en ninguna de las dos regiones.",
+          "verified_date": "2026-03-18"
+        }
+      },
+      "features": {
+        "accumulator_boost": {
+          "available": true,
+          "name": "Mejora tu premio en acumuladas",
+          "tiers": [
+            {
+              "selections": 3,
+              "boost": "5%",
+              "multiplier": 1.05
+            },
+            {
+              "selections": 6,
+              "boost": "10%",
+              "multiplier": 1.1
+            },
+            {
+              "selections": 8,
+              "boost": "15%",
+              "multiplier": 1.15
+            },
+            {
+              "selections": 12,
+              "boost": "20%",
+              "multiplier": 1.2
+            }
+          ]
+        }
+      },
+      "certifications": null,
+      "games_shared": {
+        "types": {
+          "slots": true,
+          "roulette": true,
+          "blackjack": true,
+          "baccarat": true,
+          "live_casino": true,
+          "sports_betting": true,
+          "poker": false,
+          "poker_note": "No como sección independiente. Dragon Tiger, Casino Hold'em y otros juegos de cartas disponibles en Casino en Vivo.",
+          "bingo": true,
+          "bingo_note": "Video Bingo con 5 juegos: Hot Dice, Last Bingo in Paris, Golden Tiger Jackpot Fortunes, Doble Bonus, Da Vinci Secret (solo CABA)",
+          "virtual_sports": false,
+          "crash_games": false,
+          "game_shows": true,
+          "game_shows_list": "Crazy Time, Funky Time, Crazy Coin Flip, Dream Catcher, Futbol Studio, Marble Race, Lightning Storm, Crazy Balls",
+          "other": "Slots de Salón (solo CABA)"
+        },
+        "sports_list": [
+          "Fútbol",
+          "Fútbol en directo",
+          "Artes Marciales",
+          "Baloncesto",
+          "Balonmano",
+          "Béisbol",
+          "Billar",
+          "Boxeo",
+          "Carreras de Caballos",
+          "Ciclismo",
+          "Críquet",
+          "Curling",
+          "Dardos",
+          "Deportes de Invierno",
+          "Fórmula 1",
+          "Fútbol Americano",
+          "Fútbol Australiano",
+          "Fútbol Playa",
+          "Fútbol Sala",
+          "Golf",
+          "Hockey Sobre Hielo",
+          "Motociclismo",
+          "Pelota Vasca",
+          "Rally",
+          "Rugby",
+          "Snooker",
+          "Tenis",
+          "Traineras",
+          "Voleibol",
+          "Voley Playa",
+          "Waterpolo"
+        ],
+        "sports_count": 31,
+        "providers": [
+          "Pragmatic Play",
+          "Playtech",
+          "Evolution"
+        ],
+        "providers_note": "Identificados desde nombres de juegos y secciones de Novedades. Lista probablemente incompleta.",
+        "rtp_info": null
+      },
+      "app": {
+        "android": null,
+        "ios": true,
+        "download_url": null,
+        "note": "Botón App Store visible en footer. No se vio botón de Android."
+      },
+      "support": {
+        "live_chat": null,
+        "live_chat_note": "No confirmado en capturas.",
+        "email": "apuestas@codere.com",
+        "phone": "0810-345-CODERE (2633)",
+        "phone_hours": "24/7",
+        "whatsapp": true,
+        "whatsapp_number": "+549 1123 775727",
+        "contact_form": null,
+        "hours": "24/7 (teléfono)",
+        "social_media": [
+          "Facebook",
+          "Instagram",
+          "X",
+          "WhatsApp"
+        ],
+        "mendoza_withdrawal_email": "retirosmza@codere.com"
+      },
+      "provinces": [
+        "CABA",
+        "Mendoza"
+      ],
+      "responsible_gambling": {
+        "self_exclusion": true,
+        "self_exclusion_details": "Registro Voluntario de Autoexclusión (ReVA) por 2 años vía saberjugar.gob.ar.",
+        "deposit_limits": true,
+        "deposit_limits_details": "Límites de tiempo, gasto y depósito obligatorios al registrarse. Reducciones inmediatas; aumentos con período de reflexión.",
+        "session_alerts": true,
+        "session_alerts_details": "Info permanente de dinero jugado y tiempo transcurrido en todas las interfaces.",
+        "time_out": true,
+        "time_out_details": "Exclusión temporal: 24 horas, 1 semana, 1 mes, hasta 6 semanas.",
+        "quick_exit": true,
+        "quick_exit_details": "Botón de salida rápida. Cierra sesión y bloquea 12 horas.",
+        "game_blocking": true,
+        "game_blocking_details": "Bloquear categorías de juegos al inicio de sesión.",
+        "mandatory_pause": true,
+        "mandatory_pause_details": "Pausa obligatoria entre sesiones configurable por tipo de juego.",
+        "self_assessment_test": true,
+        "self_assessment_url": "https://saberjugar.gob.ar/?page=autoevaluacion",
+        "auto_exclusion_url": "https://saberjugar.gob.ar/?page=autoexclusion",
+        "reality_checks": true,
+        "game_history": true,
+        "helplines_by_region": {
+          "CABA": "0800-666-6006"
+        },
+        "external_resources": [
+          "saberjugar.gob.ar"
+        ]
+      },
+      "rating": null,
+      "highlights": null,
+      "pros": null,
+      "cons": null,
+      "verdict": null,
+      "review": null,
+      "meta_description": null,
+      "scraped_date": "2026-03-18",
+      "last_editorial_update": null,
+      "crosscheck_date": "2026-03-18",
+      "crosscheck_status": "verified"
+    },
+    {
+      "id": "betsson",
+      "name": "Betsson",
+      "slug": "betsson-review",
+      "domain": "betsson.bet.ar",
+      "operator_group": "Betsson Malta Holding Limited",
+      "logo": null,
+      "regions": [
+        {
+          "region_id": "betsson-pba",
+          "province": "Prov. Buenos Aires",
+          "subdomain": "pba.betsson.bet.ar",
+          "url": "https://pba.betsson.bet.ar/",
+          "operator_local": "Casino de Victoria SA - Betsson Malta Holding Limited UT",
+          "cuit": "33-71726663-9",
+          "license": {
+            "regulator": "Instituto Provincial de Lotería y Casinos de la Provincia de Buenos Aires",
+            "resolution": "RESO-2020-795-GDEBA-IPLYCMGM (29/12/2020)",
+            "status": "activa"
+          },
+          "helpline": "0800-444-4000",
+          "tabs": [
+            "Apuestas Deportivas",
+            "Apuestas en Vivo",
+            "Casino",
+            "Casino en Vivo",
+            "Jackpots",
+            "Promociones",
+            "App",
+            "Club VIP",
+            "Blog"
+          ],
+          "games_casino_count": 2005,
+          "payments_deposit": [
+            {
+              "name": "AstroPay",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "Tarjetas de Débito (Visa, MasterCard)",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "Cupón de Pago (PagoFácil)",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "DEBIN",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "Cobro Express",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "Pago 24",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "Mercado Pago",
+              "min": 500,
+              "max": null
+            }
+          ]
+        },
+        {
+          "region_id": "betsson-caba",
+          "province": "CABA",
+          "subdomain": "caba.betsson.bet.ar",
+          "url": "https://caba.betsson.bet.ar/",
+          "operator_local": "Betsson Malta Holding Limited - Casino de Victoria SA",
+          "cuit": "30-71727906-5",
+          "license": {
+            "regulator": "LOTBA (Lotería de la Ciudad de Buenos Aires)",
+            "resolution": "DI-2021-1166-GCABA-LOTBA (10/09/2021)",
+            "status": "activa"
+          },
+          "helpline": "0800-866-6006",
+          "tabs": [
+            "Apuestas Deportivas",
+            "Apuestas en Vivo",
+            "Casino",
+            "Casino en Vivo",
+            "Jackpots",
+            "Carreras de Caballos",
+            "Promociones",
+            "App",
+            "Club VIP",
+            "Blog"
+          ],
+          "games_casino_count": 1231,
+          "has_horse_racing": true,
+          "payments_deposit": [
+            {
+              "name": "AstroPay",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "Tarjetas de Débito (Visa, MasterCard)",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "Cupón de Pago",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "DEBIN",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "Mercado Pago",
+              "min": 500,
+              "max": null
+            }
+          ]
+        },
+        {
+          "region_id": "betsson-cba",
+          "province": "Córdoba",
+          "subdomain": "cba.betsson.bet.ar",
+          "url": "https://cba.betsson.bet.ar/",
+          "operator_local": "Online Cordoba Betsson Malta Holding Limited - Casino Victoria SA - Union Transitoria",
+          "cuit": "30-71772488-3",
+          "license": {
+            "regulator": "Lotería de la Provincia de Córdoba",
+            "resolution": "Resolución del Directorio N° 1689/23 Serie '1' (01/02/2023)",
+            "status": "activa"
+          },
+          "helpline": "0800-777-2983 (AYUDA)",
+          "responsible_gambling_links": [
+            "Juego responsable",
+            "Juego autorizado",
+            "Autoevaluación",
+            "Jugadores anónimos WhatsApp",
+            "Centro de ayuda"
+          ],
+          "tabs": [
+            "Apuestas Deportivas",
+            "Apuestas en Vivo",
+            "Casino",
+            "Casino en Vivo",
+            "Jackpots",
+            "Promociones",
+            "Club VIP",
+            "Blog"
+          ],
+          "games_casino_count": 828,
+          "casino_categories": [
+            "Juegos nuevos",
+            "Los más populares",
+            "Exclusivos de Betsson",
+            "Drops and wins",
+            "Juegos con compra",
+            "Jackpots",
+            "Tragamonedas",
+            "Todos los juegos"
+          ],
+          "casino_en_vivo_count": 94,
+          "casino_en_vivo_categories": [
+            "Betsson Lounge",
+            "Los más populares",
+            "Mesas exclusivas",
+            "Ruleta en vivo",
+            "Blackjack en vivo",
+            "Todos los juegos"
+          ],
+          "payments_deposit": [
+            {
+              "name": "Tarjetas de Débito (Visa, MasterCard)",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "DEBIN",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "AstroPay",
+              "min": 500,
+              "max": null
+            },
+            {
+              "name": "Depósito Bancario",
+              "min": 500,
+              "max": null,
+              "note": "Cuentas conjuntas aceptadas si sos titular principal"
+            },
+            {
+              "name": "Mercado Pago",
+              "min": 500,
+              "max": null
+            }
+          ]
+        }
+      ],
+      "payments_withdrawal_shared": {
+        "methods": [
+          {
+            "name": "Pago Bancario",
+            "speed": "3-5 días hábiles",
+            "min": 1000
+          },
+          {
+            "name": "Mercado Pago",
+            "speed": "Hasta 15 minutos después de aprobado",
+            "min": 1000,
+            "max_monthly_transactions": 60,
+            "max_amount": 4500000
+          },
+          {
+            "name": "AstroPay",
+            "speed": "3-5 días hábiles",
+            "min": 1000
+          }
+        ],
+        "review_time": "Hasta 24 horas laborables (cuenta debe estar verificada)",
+        "first_withdrawal_requires_kyc": true
+      },
+      "bonuses_shared": {
+        "welcome": {
+          "description": "Hasta $350.000 en bono + 200 giros gratis con primer depósito",
+          "amount_max": 350000,
+          "free_spins": 200,
+          "extra": "25 giros gratis extra si te registrás desde la App (en Tucanito)",
+          "min_deposit": null,
+          "wagering": "x8 (dato del crosscheck, fuente: lapaginamillonaria.com)",
+          "wagering_note": "T&C colapsados en la página, no se pudieron extraer wagering ni plazo exacto",
+          "promo_code": null,
+          "verified_date": "2026-03-18",
+          "wagering_multiplier": 8
+        },
+        "casino": {
+          "description": "Hasta $350.000 en bono (mismo bono de bienvenida, el usuario elige deportes o casino)",
+          "verified_date": "2026-03-18"
+        },
+        "no_deposit": {
+          "available": false,
+          "note": "No encontrado",
+          "verified_date": "2026-03-18"
+        }
+      },
+      "promotions_count": 25,
+      "promotions_highlights": [
+        "Gran Torneo de Slots: pozo $262.500.000",
+        "Super Liga de $175.000.000",
+        "Torneo de San Patricio $17.500.000",
+        "Pago Anticipado Futbolero y NBA",
+        "Bono semanal",
+        "Club VIP",
+        "Escalera de combinadas",
+        "Combinada Segura",
+        "Reto Millonario de Betsson"
+      ],
+      "games_shared": {
+        "types": {
+          "slots": true,
+          "roulette": true,
+          "blackjack": true,
+          "baccarat": true,
+          "live_casino": true,
+          "sports_betting": true,
+          "poker": false,
+          "bingo": false,
+          "virtual_sports": false,
+          "crash_games": false,
+          "game_shows": true,
+          "horse_racing": true,
+          "horse_racing_note": "Solo en CABA. Carreras internacionales: USA, UK, Francia, Italia, Suecia, Sudáfrica, etc.",
+          "jackpots": true,
+          "other": "Exclusivos de Betsson, Betsson Lounge (mesas exclusivas)"
+        },
+        "casino_categories_pba": [
+          "Juegos nuevos",
+          "Exclusivos de Betsson",
+          "Los más populares",
+          "Drops and wins",
+          "Jackpot exclusivo",
+          "Juegos con compra",
+          "Tragamonedas",
+          "En tendencia",
+          "Clásicos",
+          "Juegos de mesa",
+          "Jackpots",
+          "Casino en vivo",
+          "Todos los juegos"
+        ],
+        "casino_en_vivo_caba": [
+          "Mesas Argentinas",
+          "Betsson Lounge",
+          "Últimas ganadoras",
+          "Los más populares",
+          "Game shows",
+          "Mesas en Español",
+          "Mesas exclusivas",
+          "En Primera persona",
+          "Ruleta en vivo",
+          "Blackjack en vivo",
+          "Mesas en vivo VIP",
+          "Baccarat en vivo",
+          "Poker en vivo"
+        ],
+        "providers": null,
+        "providers_note": "No se identificaron proveedores explícitamente. Pragmatic Play visible en Drops & Wins.",
+        "rtp_info": null
+      },
+      "app": {
+        "android": true,
+        "ios": true,
+        "download_url": null,
+        "note": "Ambos botones visibles en footer. 25 giros gratis extra si te registrás desde la app."
+      },
+      "support": {
+        "live_chat": true,
+        "live_chat_hours": "24/7",
+        "live_chat_response": "1 minuto",
+        "email": "soporte@pba.betsson.bet.ar",
+        "email_response": "1 hora",
+        "phone": null,
+        "whatsapp": true,
+        "whatsapp_number": "+54 9 11 4146-6948",
+        "hours": "24/7",
+        "social_media": null
+      },
+      "provinces": [
+        "Prov. Buenos Aires",
+        "CABA",
+        "Córdoba"
+      ],
+      "responsible_gambling": {
+        "self_exclusion": true,
+        "self_exclusion_details": "Pausas de 24 horas hasta 2 años de autoexclusión. También vía Lotería Provincial.",
+        "deposit_limits": true,
+        "session_alerts": true,
+        "session_alerts_details": "Verificación de la realidad a las 3 horas y luego cada 60 minutos.",
+        "session_time_limits": true,
+        "session_time_limits_details": "Límites diarios, semanales y mensuales de tiempo de sesión.",
+        "self_assessment_test": true,
+        "minor_protection": true,
+        "minor_protection_note": "Recomiendan NetNanny. 18+ obligatorio.",
+        "g4_certification": true,
+        "third_party_exclusion": true,
+        "third_party_exclusion_note": "Podés pedir bloqueo de amigos/familiares contactando atención al cliente.",
+        "helplines_by_region": {
+          "Prov. Buenos Aires": "0800-444-4000 y +54 11 5031 8189 (24/7, 365 días)",
+          "CABA": "0800-866-6006",
+          "Córdoba": "0800-777-2983 (AYUDA)"
+        },
+        "external_resources": [
+          "Jugadores Anónimos (jugadoresanonimos.org.ar)",
+          "loteria.gba.gov.ar"
+        ]
+      },
+      "rating": null,
+      "highlights": null,
+      "pros": null,
+      "cons": null,
+      "verdict": null,
+      "review": null,
+      "meta_description": null,
+      "scraped_date": "2026-03-18",
+      "last_editorial_update": null,
+      "crosscheck_date": "2026-03-18",
+      "crosscheck_status": "verified"
+    },
+    {
+      "id": "betwarrior",
+      "name": "BetWarrior",
+      "slug": "betwarrior-review",
+      "domain": "betwarrior.bet.ar",
+      "operator_group": "BetWarrior Argentina",
+      "logo": null,
+      "sponsorships": [
+        "Selección Argentina de Fútbol",
+        "Las Leonas",
+        "Los Leones",
+        "Asociación Argentina de Tenis (AAT)",
+        "Argentina Open"
+      ],
+      "regions": [
+        {
+          "region_id": "bw-caba",
+          "province": "CABA",
+          "subdomain": "caba.betwarrior.bet.ar",
+          "url": "https://caba.betwarrior.bet.ar/",
+          "license": {
+            "regulator": "LOTBA",
+            "status": "activa"
+          },
+          "helpline": "0800-666-6006",
+          "email_support": "ayuda@caba.betwarrior.bet.ar",
+          "payments_deposit": [
+            {
+              "name": "AstroPay Card",
+              "min": 1000,
+              "max": 1500000
+            },
+            {
+              "name": "Depósito con QR",
+              "min": 1000,
+              "speed": "Inmediato"
+            },
+            {
+              "name": "Transferencia Bancaria",
+              "min": 1000
+            },
+            {
+              "name": "Tarjeta de Débito (Mercado Pago)",
+              "min": 1000
+            },
+            {
+              "name": "Tarjeta de Crédito (Mercado Pago)",
+              "min": 1000
+            }
+          ],
+          "bonuses_sports": {
+            "amount_max": 500000,
+            "free_spins": 150,
+            "wagering": "x10 sobre monto del bono",
+            "wagering_multiplier": 10,
+            "min_odds": 1.7,
+            "days": 15
+          },
+          "games_casino": {
+            "slots_classics": 128,
+            "roulette_live": 66,
+            "roulette_special": 13,
+            "blackjack_live": 235,
+            "blackjack_special": 28,
+            "baccarat_live": 68,
+            "show_games": 25,
+            "poker_live": 12,
+            "table_games": 40
+          }
+        },
+        {
+          "region_id": "bw-pba",
+          "province": "Prov. Buenos Aires",
+          "subdomain": "pba.betwarrior.bet.ar",
+          "url": "https://pba.betwarrior.bet.ar/",
+          "license": {
+            "regulator": "IPLyC Prov. Buenos Aires",
+            "status": "activa"
+          },
+          "helpline": "0800-444-4000",
+          "email_support": "ayuda@pba.betwarrior.bet.ar",
+          "payments_deposit": [
+            {
+              "name": "AstroPay Card",
+              "min": 1000
+            },
+            {
+              "name": "Depósito con QR",
+              "min": 1000,
+              "speed": "Inmediato"
+            },
+            {
+              "name": "Transferencia Bancaria",
+              "min": 1000,
+              "max": 3000000,
+              "speed": "Hasta 48hs",
+              "cvu": "0000061100000000063913",
+              "alias": "betwarrior.pba"
+            },
+            {
+              "name": "Tarjeta de Débito (Mercado Pago)",
+              "min": 1000,
+              "max": 500000
+            },
+            {
+              "name": "Tarjeta de Crédito (Mercado Pago)",
+              "min": 1000,
+              "max": 100000,
+              "cards": "Visa, Mastercard"
+            },
+            {
+              "name": "Dinero en Cuenta (Mercado Pago)",
+              "min": 1000
+            }
+          ],
+          "has_cash_withdrawal": true,
+          "cash_withdrawal_locations": [
+            "Olavarría",
+            "Ezeiza",
+            "Polvorines"
+          ],
+          "bonuses_sports": {
+            "amount_max": 500000,
+            "free_spins": 150,
+            "wagering": "x8 sobre depósito + bono",
+            "wagering_multiplier": 8,
+            "min_odds": 1.7,
+            "days": 7,
+            "note": "Wagering más bajo y plazo más corto que CABA"
+          }
+        },
+        {
+          "region_id": "bw-mendoza",
+          "province": "Mendoza",
+          "subdomain": "mza.betwarrior.bet.ar",
+          "url": "https://mza.betwarrior.bet.ar/",
+          "license": {
+            "regulator": "IPJyC Mendoza",
+            "status": "activa"
+          },
+          "helpline": "2614247536",
+          "email_support": "ayuda@mza.betwarrior.bet.ar",
+          "payments_deposit": [
+            {
+              "name": "AstroPay Card",
+              "min": 1000
+            },
+            {
+              "name": "Depósito con QR",
+              "min": 1000,
+              "speed": "Inmediato"
+            },
+            {
+              "name": "Transferencia Bancaria",
+              "min": 1000,
+              "max": 3000000,
+              "speed": "Hasta 48hs"
+            },
+            {
+              "name": "Tarjeta de Débito (Mercado Pago)",
+              "min": 1000,
+              "max": 500000
+            },
+            {
+              "name": "Tarjeta de Crédito (Mercado Pago)",
+              "min": 1000,
+              "max": 100000
+            },
+            {
+              "name": "Dinero en Cuenta (Mercado Pago)",
+              "min": 1000
+            }
+          ],
+          "bonuses_sports": {
+            "amount_max": 500000,
+            "free_spins": 150,
+            "wagering": "x10 sobre monto del bono",
+            "wagering_multiplier": 10,
+            "min_odds": 1.7,
+            "days": 15
+          }
+        },
+        {
+          "region_id": "bw-larioja",
+          "province": "La Rioja",
+          "subdomain": "argentina.betwarrior.bet.ar",
+          "license": {
+            "regulator": "AJALAR (La Rioja)",
+            "status": "activa"
+          },
+          "helpline": "0380-4427527",
+          "payments_deposit": [
+            {
+              "name": "AstroPay Card",
+              "min": 1000
+            },
+            {
+              "name": "Depósito con QR",
+              "min": 1000
+            },
+            {
+              "name": "Transferencia Bancaria",
+              "min": 1000
+            },
+            {
+              "name": "Dinero en Cuenta (Mercado Pago)",
+              "min": 1000
+            },
+            {
+              "name": "Tarjeta de Débito (Mercado Pago)",
+              "min": 1000
+            },
+            {
+              "name": "Tarjeta de Crédito (Mercado Pago)",
+              "min": 1000
+            }
+          ],
+          "bonuses_sports": {
+            "amount_max": 500000,
+            "free_spins": 150,
+            "wagering": "x10 sobre monto del bono",
+            "wagering_multiplier": 10,
+            "min_odds": 1.7,
+            "days": 15
+          }
+        },
+        {
+          "region_id": "bw-chubut",
+          "province": "Chubut",
+          "subdomain": "argentina.betwarrior.bet.ar",
+          "license": {
+            "regulator": "Lotería del Chubut",
+            "status": "activa"
+          },
+          "payments_deposit": [
+            {
+              "name": "Depósito con QR",
+              "min": 1000
+            },
+            {
+              "name": "Transferencia Bancaria",
+              "min": 1000
+            },
+            {
+              "name": "Dinero en Cuenta (Mercado Pago)",
+              "min": 1000
+            }
+          ],
+          "payments_note": "Menos métodos que otras regiones: no tiene AstroPay ni tarjetas de débito/crédito"
+        },
+        {
+          "region_id": "bw-neuquen",
+          "province": "Neuquén",
+          "subdomain": "argentina.betwarrior.bet.ar",
+          "license": {
+            "regulator": null,
+            "status": "activa"
+          },
+          "payments_deposit": [
+            {
+              "name": "Depósito con QR",
+              "min": 1000
+            },
+            {
+              "name": "Transferencia Bancaria",
+              "min": 1000
+            },
+            {
+              "name": "Dinero en Cuenta (Mercado Pago)",
+              "min": 1000
+            },
+            {
+              "name": "Tarjeta de Débito (Mercado Pago)",
+              "min": 1000
+            },
+            {
+              "name": "Tarjeta de Crédito (Mercado Pago)",
+              "min": 1000
+            }
+          ]
+        },
+        {
+          "region_id": "bw-salta",
+          "province": "Salta",
+          "subdomain": "argentina.betwarrior.bet.ar",
+          "license": {
+            "regulator": null,
+            "status": "activa"
+          },
+          "payments_deposit": [
+            {
+              "name": "AstroPay Card",
+              "min": 1000
+            },
+            {
+              "name": "Depósito con QR",
+              "min": 1000
+            },
+            {
+              "name": "Transferencia Bancaria",
+              "min": 1000
+            },
+            {
+              "name": "Dinero en Cuenta (Mercado Pago)",
+              "min": 1000
+            },
+            {
+              "name": "Tarjeta de Débito (Mercado Pago)",
+              "min": 1000
+            },
+            {
+              "name": "Tarjeta de Crédito (Mercado Pago)",
+              "min": 1000
+            }
+          ],
+          "has_physical_coupon": true,
+          "physical_coupon_note": "Cupón para apostar en agencias de lotería habilitadas. También válido en Jujuy."
+        }
+      ],
+      "payments_withdrawal_shared": {
+        "methods": [
+          {
+            "name": "Transferencia Bancaria (CBU/CVU)",
+            "speed": "Hasta 48hs revisión + 5 días hábiles acreditación"
+          }
+        ],
+        "min_withdrawal": 1000,
+        "max_withdrawal": 2500000,
+        "max_per_day": 1,
+        "first_withdrawal_requires_kyc": true,
+        "max_bank_accounts": 3,
+        "pba_cash_withdrawal": "Disponible en sucursales Olavarría, Ezeiza, Polvorines (solo PBA)"
+      },
+      "bonuses_shared": {
+        "sports": {
+          "description": "100% del primer depósito hasta $500.000 + 150 giros gratis",
+          "amount_max": 500000,
+          "free_spins": 150,
+          "free_spins_games": [
+            "Chilli Heat",
+            "Sweet Bonanza",
+            "Gates of Olympus",
+            "Joker's Jewels",
+            "Big Bass Bonanza"
+          ],
+          "free_spins_wagering": "x20 sobre ganancias",
+          "free_spins_days": 5,
+          "wagering_varies_by_region": true,
+          "wagering_summary": "CABA y Mendoza: x10, 15 días. PBA: x8, 7 días. Resto: x10, 15 días.",
+          "verified_date": "2026-03-18"
+        },
+        "casino": {
+          "description": "100% del primer depósito hasta $500.000 + 150 giros gratis",
+          "amount_max": 500000,
+          "free_spins": 150,
+          "wagering": "x55 sobre depósito + bono",
+          "wagering_multiplier": 55,
+          "days": 5,
+          "contribution": {
+            "slots": "100%",
+            "roulette_blackjack": "10%",
+            "baccarat": "10%",
+            "crash_games": "0%"
+          },
+          "eligible_providers": [
+            "Pragmatic Play",
+            "Evolution",
+            "Live88",
+            "Games Global",
+            "NetEnt",
+            "Red Tiger",
+            "RubyPlay",
+            "CT-Gaming",
+            "Zitro",
+            "ShowGame",
+            "IGT",
+            "Ainsworth",
+            "OneTouch",
+            "Rake",
+            "Ezugi"
+          ],
+          "verified_date": "2026-03-18"
+        },
+        "no_deposit": {
+          "available": false,
+          "verified_date": "2026-03-18"
+        }
+      },
+      "games_shared": {
+        "types": {
+          "slots": true,
+          "roulette": true,
+          "blackjack": true,
+          "baccarat": true,
+          "live_casino": true,
+          "sports_betting": true,
+          "poker": true,
+          "poker_note": "12 variantes en vivo en CABA: Casino Hold'em, Texas Hold'em, Three Card, Caribbean Stud, Teen Patti",
+          "bingo": true,
+          "bingo_note": "Video Bingo disponible",
+          "virtual_sports": false,
+          "crash_games": true,
+          "game_shows": true,
+          "game_shows_list": [
+            "Crazy Time",
+            "Sweet Bonanza Candyland",
+            "Mega Wheel",
+            "Dream Catcher",
+            "Monopoly Live",
+            "Crazy Coin Flip",
+            "Money Time",
+            "Lightning Ball",
+            "Fruit Party",
+            "Dead or Alive: Saloon"
+          ],
+          "video_poker": true,
+          "video_keno": true,
+          "other": "Ruleta Electrónica"
+        },
+        "sports_list": [
+          "Fútbol",
+          "Tenis",
+          "Básquet/NBA/LNB",
+          "E-sports",
+          "Fórmula 1",
+          "Deportes de motor",
+          "UFC/MMA",
+          "Rugby Union",
+          "Rugby League",
+          "Voleibol",
+          "Golf",
+          "Béisbol",
+          "Hockey Hielo"
+        ],
+        "sports_events": "300.000+ eventos deportivos en vivo",
+        "providers": [
+          "Pragmatic Play",
+          "Evolution",
+          "Live88",
+          "Games Global",
+          "NetEnt",
+          "Red Tiger",
+          "RubyPlay",
+          "CT-Gaming",
+          "Zitro",
+          "ShowGame",
+          "IGT",
+          "Ainsworth",
+          "OneTouch",
+          "Rake",
+          "Ezugi",
+          "Play'n GO"
+        ],
+        "rtp_info": "93%-98% en tragamonedas. RTP disponible en tablas de pago de cada juego. RNG probado independientemente. Proveedores con licencia MFSA Malta.",
+        "exclusive_games": [
+          "BetWarrior Auto Roulette",
+          "BetWarrior Blackjack 1/2/X",
+          "Ruleta Latina BetWarrior",
+          "BetWarrior Auto Mega Roulette"
+        ]
+      },
+      "features": {
+        "bet_builder": true,
+        "cashout": true,
+        "live_betting": true,
+        "odds_boost": true,
+        "early_payout": true,
+        "second_chance": true,
+        "telegram_channel": true
+      },
+      "app": {
+        "android": true,
+        "ios": true,
+        "download_url": null,
+        "features": [
+          "Pagos más rápidos",
+          "Atención 24/7",
+          "Aumentos de ganancias en tiempo real",
+          "Promociones exclusivas",
+          "Torneo de Amigos",
+          "Rankings",
+          "Estadísticas"
+        ]
+      },
+      "support": {
+        "live_chat": true,
+        "live_chat_hours": "24/7",
+        "live_chat_response": "Menos de 1 minuto",
+        "phone": "+54 11 5168-5666",
+        "phone_hours": "Lunes a Domingo 10 a 22h",
+        "email_varies_by_region": true,
+        "emails": {
+          "CABA": "ayuda@caba.betwarrior.bet.ar",
+          "PBA": "ayuda@pba.betwarrior.bet.ar",
+          "Mendoza": "ayuda@mza.betwarrior.bet.ar",
+          "General": "ayuda@betwarrior.bet.ar"
+        },
+        "social_media": [
+          "Instagram",
+          "Facebook",
+          "X",
+          "YouTube"
+        ],
+        "telegram": true
+      },
+      "provinces": [
+        "CABA",
+        "Prov. Buenos Aires",
+        "Mendoza",
+        "La Rioja",
+        "Chubut",
+        "Neuquén",
+        "Salta"
+      ],
+      "responsible_gambling": {
+        "self_exclusion": true,
+        "deposit_limits": true,
+        "deposit_limits_details": "Diarios, semanales y mensuales. Reducciones inmediatas, aumentos con 24hs de espera.",
+        "session_alerts": null,
+        "time_out": null,
+        "quick_exit": null,
+        "self_assessment_test": null,
+        "minor_protection": null,
+        "helplines_by_region": {
+          "CABA": "0800-666-6006",
+          "Prov. Buenos Aires": "0800-444-4000",
+          "Mendoza": "2614247536",
+          "La Rioja": "0380-4427527"
+        },
+        "external_resources": null
+      },
+      "rating": null,
+      "highlights": null,
+      "pros": null,
+      "cons": null,
+      "verdict": null,
+      "review": null,
+      "meta_description": null,
+      "scraped_date": "2026-03-18",
+      "last_editorial_update": null,
+      "crosscheck_date": "2026-03-18",
+      "crosscheck_status": "verified"
+    },
+    {
+      "id": "bplay",
+      "name": "Bplay",
+      "slug": "bplay-review",
+      "domain": "bplay.bet.ar",
+      "operator_group": "Grupo Boldt",
+      "logo": null,
+      "sponsorships": [
+        "ATC (Sponsor Oficial)",
+        "Estudiantes de La Plata",
+        "Talleres de Córdoba",
+        "Godoy Cruz",
+        "Huracán"
+      ],
+      "app": {
+        "android": true,
+        "ios": true
+      },
+      "regions": [
+        {
+          "region_id": "bplay-caba",
+          "province": "CABA",
+          "subdomain": "caba.bplay.bet.ar",
+          "url": "https://caba.bplay.bet.ar/"
+        },
+        {
+          "region_id": "bplay-pba",
+          "province": "Prov. Buenos Aires",
+          "subdomain": "bplay.bet.ar",
+          "url": "https://www.bplay.bet.ar/"
+        },
+        {
+          "region_id": "bplay-santafe",
+          "province": "Santa Fe"
+        },
+        {
+          "region_id": "bplay-entrerios",
+          "province": "Entre Ríos"
+        },
+        {
+          "region_id": "bplay-mendoza",
+          "province": "Mendoza",
+          "subdomain": "mendoza.bplay.bet.ar"
+        },
+        {
+          "region_id": "bplay-cordoba",
+          "province": "Córdoba",
+          "subdomain": "cordoba.bplay.com.ar",
+          "domain_note": "Usa .com.ar en vez de .bet.ar — caso único"
+        },
+        {
+          "region_id": "bplay-jujuy",
+          "province": "Jujuy",
+          "subdomain": "jujuy.bplay.bet.ar"
+        }
+      ],
+      "bonuses_shared": {
+        "registration_no_deposit": {
+          "description": "Registrate y te llevás $25.000: bono casino $10.000 + freebet $10.000 + freebet $5.000 + 20 Giros en Joker Jewels",
+          "total_value": 25000,
+          "components": [
+            {
+              "name": "Bono casino",
+              "amount": 10000,
+              "wagering_multiplier": 52.5,
+              "wagering_base": "bono",
+              "max_conversion": 20000,
+              "days": 4,
+              "contribution_slots": "100%",
+              "contribution_live_mesa": "0%"
+            },
+            {
+              "name": "Freebet deportiva",
+              "amount": 10000,
+              "conditions": "Simple, prematch, cuota 1.70-5.00, mercado 1x2 fútbol",
+              "days": 4
+            },
+            {
+              "name": "Freebet evento especial",
+              "amount": 5000,
+              "conditions": "Simple, prematch, mercado 1x2, evento comunicado en redes"
+            },
+            {
+              "name": "Tiros Gratis",
+              "amount": 20,
+              "type": "free_spins",
+              "game": "Joker Jewels"
+            }
+          ],
+          "restrictions": "Válido una vez por persona/DNI. Se cancela si solicitás retiro.",
+          "vigencia": "01/11/2025 - 31/12/2026",
+          "verified_date": "2026-03-24",
+          "crosscheck_note": "Wagering x52.5 CONFIRMADO en T&C de CABA — corregido de x2.5 original"
+        },
+        "first_deposit": {
+          "description": "100% match primer depósito hasta $500.000",
+          "match_percent": 100,
+          "amount_max": 500000,
+          "min_deposit": 500,
+          "wagering_multiplier": 35,
+          "wagering_base": "monto del depósito",
+          "max_conversion": 70000,
+          "days": 4,
+          "contribution_slots": "100%",
+          "contribution_live_mesa": "0%",
+          "verified_date": "2026-03-24"
+        },
+        "no_deposit": {
+          "available": true,
+          "description": "Bono registro $25.000 (sin depósito requerido)",
+          "verified_date": "2026-03-24"
+        }
+      },
+      "games_shared": {
+        "types": {
+          "slots": true,
+          "roulette": true,
+          "blackjack": true,
+          "live_casino": true,
+          "sports_betting": true,
+          "poker": true,
+          "video_bingo": true,
+          "jackpot": true,
+          "casual_games": true,
+          "mini_juegos": true
+        },
+        "providers": [
+          "Pragmatic Play",
+          "Games Global",
+          "Playtech",
+          "Red Tiger",
+          "Ainsworth",
+          "Big Time Gaming",
+          "Nolimit City",
+          "ZITRO",
+          "NetEnt",
+          "Habanero",
+          "Hacksaw Gaming",
+          "BGaming",
+          "Iron Dog",
+          "Playson",
+          "Synot",
+          "Evolution",
+          "Ezugi"
+        ],
+        "total_providers": 21
+      },
+      "support": {
+        "live_chat": true,
+        "email": null,
+        "phone": null,
+        "hours": "24/7"
+      },
+      "responsible_gambling": {
+        "self_exclusion": true,
+        "deposit_limits": true,
+        "helplines_by_region": {
+          "CABA": null,
+          "Prov. Buenos Aires": "0800-444-4000",
+          "Mendoza": "261 4247536"
+        }
+      },
+      "regional_wagering_summary": {
+        "registration_casino": "x52.5 (todas las regiones)",
+        "first_deposit": "x35 (todas las regiones)",
+        "promos_semanales_CABA": "x50",
+        "promos_semanales_Mendoza": "x55 slots / x8 deportes",
+        "note": "Mendoza tiene promos semanales con estructura diferente a CABA"
+      },
+      "rating": null,
+      "highlights": [
+        "7 provincias (igual que BetWarrior)",
+        "Bono sin depósito $25.000",
+        "Sponsor ATC y 4 clubes de fútbol",
+        "Grupo Boldt (27 casinos físicos)",
+        "+300 juegos"
+      ],
+      "pros": [
+        "Bono registro generoso sin depósito",
+        "7 provincias",
+        "App Android + iOS",
+        "Promos semanales rotativas"
+      ],
+      "cons": [
+        "Wagering x52.5 en bono casino registro (altísimo)",
+        "4 días para liberar (muy corto)",
+        "Max conversión $20.000"
+      ],
+      "verdict": null,
+      "scraped_date": "2026-03-24",
+      "crosscheck_date": "2026-03-24",
+      "crosscheck_status": "verified — wagering corregido con capturas T&C"
+    },
+    {
+      "id": "easybet",
+      "name": "EasyBet",
+      "slug": "easybet-review",
+      "domain": "easybet.bet.ar",
+      "operator_group": "Dynamo Tyche S.A. - Hotel Casino Tandil S.A. - U.T.",
+      "cuit": "30-71861490-9",
+      "logo": null,
+      "app": {
+        "android": false,
+        "ios": false
+      },
+      "regions": [
+        {
+          "region_id": "easybet-pba",
+          "province": "Prov. Buenos Aires",
+          "url": "https://easybet.bet.ar/",
+          "license": {
+            "regulator": "Instituto Provincial de Loterías y Casinos de la Provincia de Buenos Aires",
+            "resolution": "RESO-2024-1024-GDEBA-IPLYC-MGGP",
+            "status": "activa"
+          }
+        }
+      ],
+      "bonuses_shared": {
+        "welcome_package": {
+          "description": "Paquete de Bienvenida progresivo — 5 niveles hasta $430.000 + 1.350 Puntos GoS",
+          "total_value": 430000,
+          "wagering_multiplier": 1,
+          "wagering_note": "x1 sobre ganancias — el más bajo del mercado argentino",
+          "verified_date": "2026-03-24"
+        },
+        "deposit_free_spins": {
+          "description": "Giros gratis por depósito: 50/100/200 giros según monto ($3k/$5k/$7k)",
+          "wagering_multiplier": 1,
+          "spin_value": 20,
+          "days": 1,
+          "verified_date": "2026-03-24"
+        },
+        "no_deposit": {
+          "available": true,
+          "description": "Misión Divertida — 30 días de juego gratuito + Nivel 1 paquete (sin depósito mínimo)",
+          "mechanism": "Puntos GoS acumulables",
+          "verified_date": "2026-03-24"
+        }
+      },
+      "payments": {
+        "deposit": [
+          {
+            "name": "Transferencia Bancaria"
+          },
+          {
+            "name": "Pago Fácil"
+          }
+        ],
+        "withdrawal": [
+          {
+            "name": "Cuenta bancaria titular",
+            "min": 500,
+            "max_daily": 1000000,
+            "speed": "Hasta 24hs hábiles"
+          }
+        ],
+        "note": "Solo 2 métodos — los más limitados del mercado"
+      },
+      "games_shared": {
+        "types": {
+          "slots": true,
+          "roulette": true,
+          "blackjack": true,
+          "live_casino": true,
+          "sports_betting": true,
+          "poker": true,
+          "crash_games": true,
+          "bingo": true
+        },
+        "providers": [
+          "1x2Gaming",
+          "3 Oaks",
+          "Air Dice",
+          "EA Gaming",
+          "Galeta",
+          "CT Interactive",
+          "Evoplay",
+          "Endorphina",
+          "Fazi",
+          "Galaxsys",
+          "Hacksaw",
+          "KA Gaming",
+          "NetEnt",
+          "OneTouch",
+          "Habanero",
+          "Platipus",
+          "PG Soft",
+          "Playson",
+          "Pateplay",
+          "Swintt",
+          "RubyPlay",
+          "Red Tiger",
+          "Smartsoft",
+          "Tada Gaming"
+        ],
+        "total_providers": 25,
+        "provider_note": "Catálogo diferenciado: PG Soft, Evoplay, CT Interactive no presentes en otros casinos argentinos"
+      },
+      "support": {
+        "live_chat": true,
+        "email": "ayuda@easybet.ar",
+        "whatsapp": "+5491157281098",
+        "phone": [
+          "0800-444-4000"
+        ],
+        "hours": null
+      },
+      "responsible_gambling": {
+        "self_exclusion": true,
+        "self_exclusion_duration": "2 años (irrevocable)",
+        "deposit_limits": true,
+        "loss_limits": true,
+        "session_time_limits": true,
+        "auto_logout_minutes": 20
+      },
+      "rating": null,
+      "highlights": [
+        "Wagering x1 — el más bajo del mercado",
+        "Misión Divertida 30 días gratis",
+        "25 proveedores diferenciados",
+        "Sistema gamificado GoS"
+      ],
+      "pros": [
+        "Wagering x1 insuperable",
+        "30 días de juego gratis sin depósito",
+        "25 proveedores únicos",
+        "Torneos gratuitos diarios"
+      ],
+      "cons": [
+        "Solo 2 métodos de pago",
+        "Solo PBA",
+        "Sin app",
+        "Sistema GoS puede ser confuso"
+      ],
+      "verdict": null,
+      "scraped_date": "2026-03-24",
+      "crosscheck_date": "2026-03-24",
+      "crosscheck_status": "sin crosscheck posible — ningún afiliado cubre EasyBet Argentina"
+    },
+    {
+      "id": "casinoclub",
+      "name": "Casino Club Online",
+      "slug": "casino-club-review",
+      "domain": "casinoclubonline.bet.ar",
+      "operator_group": "Grupo Boldt (Casino Club S.A.)",
+      "logo": null,
+      "physical_casinos": 27,
+      "headquarters": "Comodoro Rivadavia, Chubut",
+      "founded_online": 2019,
+      "app": {
+        "android": true,
+        "ios": true
+      },
+      "regions": [
+        {
+          "region_id": "cc-santacruz",
+          "province": "Santa Cruz"
+        },
+        {
+          "region_id": "cc-chubut",
+          "province": "Chubut"
+        },
+        {
+          "region_id": "cc-lapampa",
+          "province": "La Pampa"
+        },
+        {
+          "region_id": "cc-misiones",
+          "province": "Misiones"
+        },
+        {
+          "region_id": "cc-tierradelfuego",
+          "province": "Tierra del Fuego"
+        },
+        {
+          "region_id": "cc-rionegro",
+          "province": "Río Negro"
+        },
+        {
+          "region_id": "cc-mendoza",
+          "province": "Mendoza"
+        }
+      ],
+      "bonuses_shared": {
+        "first_deposit_slots": {
+          "description": "100% match hasta $500.000 en slots — código MISLOTS",
+          "match_percent": 100,
+          "amount_max": 500000,
+          "promo_code": "MISLOTS",
+          "wagering_multiplier": 45,
+          "wagering_base": "bono",
+          "days": 30,
+          "contribution_slots": "100%",
+          "contribution_live": "0%",
+          "verified_date": "2026-03-24"
+        },
+        "first_deposit_live": {
+          "description": "100% match hasta $500.000 en mesas en vivo — código MIMESA",
+          "match_percent": 100,
+          "amount_max": 500000,
+          "promo_code": "MIMESA",
+          "wagering_multiplier": 100,
+          "wagering_base": "bono",
+          "days": 30,
+          "contribution_live": "100%",
+          "wagering_note": "x100 — el wagering más alto del mercado argentino",
+          "verified_date": "2026-03-24"
+        },
+        "no_deposit": {
+          "available": false,
+          "verified_date": "2026-03-24"
+        },
+        "crosscheck_note": "casino-club-ar.com menciona bono 100% hasta $150.000 + 100 giros con rollover x35. Difiere de nuestro scraping (x45 slots, x100 vivo con códigos MISLOTS/MIMESA). Posiblemente promos diferentes en períodos distintos. Mantener dato directo del sitio."
+      },
+      "payments": {
+        "deposit": [
+          {
+            "name": "Mercado Pago"
+          },
+          {
+            "name": "Transferencia bancaria"
+          },
+          {
+            "name": "Tarjeta de débito Visa"
+          },
+          {
+            "name": "Tarjeta de débito Mastercard"
+          },
+          {
+            "name": "Ualá"
+          },
+          {
+            "name": "Vales prepagos"
+          }
+        ],
+        "deposit_note": "NO acepta tarjetas de crédito (política regulatoria). Depósito mínimo $1.500. Acreditación en menos de 3 minutos. Métodos pueden variar por provincia.",
+        "withdrawal": [
+          {
+            "name": "Transferencia bancaria"
+          },
+          {
+            "name": "Retiro en caja física (casinos)"
+          }
+        ],
+        "withdrawal_note": "Retiro mín $2.500, máx $950.000 por operación. Tiempo: 6-72hs. Sin comisiones en depósitos. Posible 2% en transferencias internacionales.",
+        "total_methods_claimed": 13,
+        "source": "crosscheck — arclubcasino.com, casinoclubargentina.online",
+        "verified_date": "2026-03-24"
+      },
+      "games_shared": {
+        "types": {
+          "slots": true,
+          "roulette": true,
+          "blackjack": true,
+          "live_casino": true,
+          "sports_betting": true,
+          "poker": true,
+          "poker_note": "4 modalidades: Texas Holdem, Omaha, MTT, SNG",
+          "bingo": true,
+          "bingo_note": "~25 títulos visibles",
+          "crash_games": false
+        },
+        "providers_identified": [
+          "Pragmatic Play",
+          "Vibra Gaming"
+        ],
+        "providers_note": "Lista más completa que el scraping original. Vibra Gaming del scraping + 7 confirmados por afiliados. Catálogo puede variar por provincia (Mendoza vs Misiones).",
+        "total_count": 200,
+        "providers_confirmed": [
+          "Pragmatic Play",
+          "Evolution",
+          "Belatra",
+          "Ruby Play",
+          "IGT",
+          "Novomatic",
+          "Aristocrat",
+          "Vibra Gaming"
+        ],
+        "providers_claimed_by_affiliates": [
+          "NetEnt",
+          "Play'n GO",
+          "Microgaming"
+        ],
+        "providers_claimed_note": "NetEnt/Play'n GO/Microgaming mencionados por sitio afiliado (casinoclubonline.net) pero NO confirmados en scraping directo. Pragmatic/Evolution/Belatra/Ruby Play/IGT/Novomatic/Aristocrat confirmados por casino-club-ar.com.",
+        "total_providers_confirmed": 8,
+        "sports_provider": "Kambi Group (proveedor tecnología apuestas deportivas)",
+        "featured_games": [
+          "Wolf Gold",
+          "Sweet Bonanza",
+          "The Dog House Megaways",
+          "88 Link (jackpot series)",
+          "Bashiba Link (jackpot series)"
+        ]
+      },
+      "support": {
+        "email": "contacto@casinoclubonline.com.ar",
+        "facebook": "@casinoclubonline.ok",
+        "instagram": "@cclub.oficial",
+        "telegram": true,
+        "phone": null
+      },
+      "responsible_gambling": {
+        "self_exclusion": null,
+        "deposit_limits": null
+      },
+      "boldt_connection": "Casino Club S.A. es parte de Grupo Boldt, igual que Bplay. Provincias diferentes: Bplay = CABA/PBA/SF/ER/MZA/CBA/JUJ. Casino Club = SC/CHU/LP/MIS/TdF/RN/MZA. OVERLAP SOLO EN MENDOZA.",
+      "rating": null,
+      "highlights": [
+        "7 provincias patagónicas ÚNICAS",
+        "27 casinos físicos",
+        "Poker con 4 modalidades",
+        "Bingo amplio (~25 títulos)"
+      ],
+      "pros": [
+        "Provincias exclusivas sin competencia",
+        "Poker real (único junto con bet365)",
+        "Bingo extenso",
+        "App Android + iOS"
+      ],
+      "cons": [
+        "Wagering x45/x100 (muy altos)",
+        "Sin bono sin depósito",
+        "Métodos de pago no detectados",
+        "Proveedores de slots incompletos"
+      ],
+      "verdict": null,
+      "scraped_date": "2026-03-24",
+      "crosscheck_date": "2026-03-24",
+      "crosscheck_status": "completado — pagos y proveedores agregados via afiliados (casino-club-ar.com, arclubcasino.com, apuestivas). Wagering x45 confirmado por apuestivas.",
+      "cuit": "30-64428602-5",
+      "address": "25 de Mayo 859, Comodoro Rivadavia, Chubut",
+      "license_regulators_by_province": {
+        "Santa Cruz": "DAFAS",
+        "Chubut": "LOAS",
+        "La Pampa": "IAS",
+        "Misiones": "IPLyC",
+        "Tierra del Fuego": "Sin dato confirmado",
+        "Río Negro": "Río Negro (ente provincial)",
+        "Mendoza": "IPJyC"
+      }
+    },
+    {
+      "id": "playuzu",
+      "name": "PlayUZU",
+      "slug": "playuzu-review",
+      "domain": "playuzu.bet.ar",
+      "operator_group": "Skill on Net (SkillOnNet Ltd)",
+      "operator_local": "Biyemas S.A. – Skill on Net S.A.U. - UT",
+      "cuit": "30-71736396-1",
+      "partnership": "Avellaneda Slots (casino físico, +30 años)",
+      "logo": null,
+      "founding_year": 2017,
+      "app": {
+        "android": false,
+        "ios": true,
+        "note": "Solo App Store"
+      },
+      "social": [
+        "Facebook",
+        "Instagram",
+        "YouTube"
+      ],
+      "trustpilot": {
+        "rating": 4.0,
+        "reviews": 4461
+      },
+      "regions": [
+        {
+          "region_id": "playuzu-caba",
+          "province": "CABA",
+          "url": "https://www.playuzu.bet.ar/",
+          "license": {
+            "regulator": "LOTBA S.E.",
+            "resolution": "DI-2023-335-GCABA-LOTBA",
+            "status": "activa",
+            "scope": "Exclusiva CABA"
+          }
+        }
+      ],
+      "bonuses_shared": {
+        "first_deposit_spins": {
+          "description": "50 Giros Gratis en John Hunter and the Book of Tut con primer depósito",
+          "free_spins": 50,
+          "free_spins_game": "John Hunter and the Book of Tut",
+          "free_spins_value": "$5 c/u",
+          "min_deposit": 1000,
+          "wagering_multiplier": 0,
+          "wagering_note": "SIN requisitos de apuesta — ganancias en dinero real directo",
+          "max_winnings": "Sin máximo",
+          "days": 3,
+          "verified_date": "2026-03-24"
+        },
+        "uzuplus_cashback": {
+          "description": "UZUplus — cashback permanente sin condiciones en cada apuesta",
+          "wagering_multiplier": 0,
+          "verified_date": "2026-03-24"
+        },
+        "extra_uzu": {
+          "description": "Extra UZU — bono condicional con wagering x60 (EXCEPCIÓN a la política de wagering cero)",
+          "wagering_multiplier": 60,
+          "days": 30,
+          "points_system": "0.5 Puntos por cada ARS 100 apostados",
+          "verified_date": "2026-03-24"
+        },
+        "no_deposit": {
+          "available": false,
+          "note": "No tiene bono sin depósito. Cuenta con Sorpresas diarias post-registro.",
+          "verified_date": "2026-03-24"
+        }
+      },
+      "payments": {
+        "deposit": [
+          {
+            "name": "Mercado Pago",
+            "min_amount": 1000
+          },
+          {
+            "name": "Tarjeta de crédito"
+          },
+          {
+            "name": "Tarjeta de débito"
+          },
+          {
+            "name": "Transferencia bancaria"
+          },
+          {
+            "name": "Billeteras electrónicas"
+          }
+        ],
+        "withdrawal": [
+          {
+            "name": "Mercado Pago",
+            "min_amount": 0,
+            "max_daily": 650000,
+            "speed": "Inmediato"
+          },
+          {
+            "name": "Transferencia bancaria",
+            "min_amount": 0
+          }
+        ],
+        "withdrawal_minimum_note": "SIN retiro mínimo ($0) — diferencial vs competencia"
+      },
+      "games_shared": {
+        "types": {
+          "slots": true,
+          "roulette": true,
+          "blackjack": true,
+          "live_casino": true,
+          "baccarat": true,
+          "arcade": true,
+          "sports_betting": false,
+          "poker": false,
+          "bingo": false,
+          "casino_only_note": "Casino puro — no tiene apuestas deportivas"
+        },
+        "providers": [
+          "Peter & Sons",
+          "BigTime Gaming",
+          "Blueprint Gaming",
+          "ELK Studios",
+          "Evolution",
+          "Eyecon",
+          "Games Global",
+          "GVG",
+          "IGT",
+          "Inspired",
+          "Light & Wonder",
+          "NetEnt",
+          "Play'n GO",
+          "Playtech",
+          "Pragmatic Play",
+          "Push Gaming",
+          "Red Tiger",
+          "Relax Gaming",
+          "Slingo",
+          "Wazdan",
+          "Yggdrasil"
+        ],
+        "total_providers": 21,
+        "total_count": 3500,
+        "total_count_note": "Estimado basado en fuentes afiliadas (argentinacasinos.com)",
+        "exclusive_features": [
+          "UZU Rueda",
+          "Prize Twister"
+        ]
+      },
+      "support": {
+        "live_chat": true,
+        "chat_hours": "24/7",
+        "chat_requires_login": true,
+        "email": "soporte@playuzu.bet.ar",
+        "phone": null,
+        "whatsapp": null
+      },
+      "responsible_gambling": {
+        "message": "EL JUEGO COMPULSIVO ES PERJUDICIAL PARA VOS Y TU FAMILIA",
+        "age_restriction": "+18",
+        "policy_version": "v1.1, 31/07/2024"
+      },
+      "rating": null,
+      "highlights": [
+        "Wagering x0 — ÚNICO en Argentina",
+        "Retiro mínimo $0",
+        "21 proveedores premium",
+        "UZUplus cashback sin condiciones",
+        "3.500+ juegos"
+      ],
+      "pros": [
+        "Wagering cero en bonos regulares",
+        "Sin retiro mínimo",
+        "Proveedores premium (Push Gaming, Yggdrasil, Light & Wonder)",
+        "Trustpilot 4/5 con 4.461 reseñas"
+      ],
+      "cons": [
+        "Solo CABA",
+        "Sin apuestas deportivas",
+        "App solo iOS",
+        "ExtraUZU tiene wagering x60 (excepción)",
+        "Afiliados inventan datos falsos sobre el bono"
+      ],
+      "verdict": null,
+      "scraped_date": "2026-03-24",
+      "crosscheck_date": "2026-03-24",
+      "crosscheck_status": "verified — 3 errores de afiliados detectados y corregidos (bono $50k falso, dep.mín incorrecto, giros inflados)"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Calculá cuánto tenés que apostar para liberar tu bono de casino. Simulador con datos reales de casinos argentinos con licencia .bet.ar."/>
+<title>Simulador de Wagering — Fortunia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-bright":"#393939","on-secondary":"#003919","secondary-fixed":"#6bfe9c","background":"#131313","primary-container":"#d4af37","on-background":"#e5e2e1","surface-container-high":"#2a2a2a","on-surface-variant":"#d0c5af","on-surface":"#e5e2e1","on-primary":"#3c2f00","surface":"#131313","outline":"#99907c","outline-variant":"#4d4635","surface-container-highest":"#353534","secondary-container":"#06bb63","surface-container-lowest":"#0e0e0e","secondary":"#4ae183","primary-fixed":"#ffe088","surface-container":"#201f1f","surface-variant":"#353534","primary":"#f2ca50","surface-container-low":"#1c1b1b","error":"#ffb4ab","tertiary":"#a3d3ff","on-secondary-fixed":"#00210c"},fontFamily:{"headline":["Space Grotesk"],"body":["Manrope"],"label":["Manrope"]},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"}}}}
+</script>
+<style>
+.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;display:inline-block;vertical-align:middle}
+.primary-gradient{background:linear-gradient(135deg,#f2ca50 0%,#d4af37 100%)}
+.secondary-gradient{background:linear-gradient(135deg,#4ae183 0%,#06bb63 100%)}
+.glass-effect{backdrop-filter:blur(12px)}
+input[type=range]{-webkit-appearance:none;appearance:none;height:8px;background:#353534;border-radius:999px;outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;background:#f2ca50;border-radius:50%;cursor:pointer;box-shadow:0 0 10px rgba(242,202,80,0.4)}
+.result-glow{box-shadow:0 0 40px rgba(74,225,131,0.1)}
+</style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+
+<!-- Responsible Gaming -->
+<div class="bg-surface-container-low text-on-surface-variant text-[10px] md:text-xs py-2 px-4 text-center font-label tracking-widest uppercase">
+Solo para mayores de 18 años. Jugá con responsabilidad. Línea de orientación al jugador: 0800-444-4000.
+</div>
+
+<!-- Nav -->
+<header class="fixed top-0 w-full z-50 bg-[#131313] bg-opacity-60 backdrop-blur-md shadow-2xl shadow-black/50">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-black tracking-tighter text-[#f2ca50] uppercase font-headline">FORTUNIA</a>
+<nav class="hidden md:flex items-center space-x-8 font-['Space_Grotesk'] font-bold tracking-tight uppercase text-sm">
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="index.html">CASINOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="bonos.html">BONOS</a>
+<a class="text-[#f2ca50] border-b-2 border-[#f2ca50] pb-1" href="simulador.html">SIMULADOR</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="guias.html">GUÍAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="noticias.html">NOTICIAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="reviews.html">ANÁLISIS</a>
+</nav>
+<!-- Mobile Hamburger -->
+<button id="menuToggle" class="md:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5" onclick="document.getElementById(\'mobileMenu\').classList.toggle(\'hidden\')">
+<span class="block w-6 h-0.5 bg-[#f2ca50]"></span>
+<span class="block w-6 h-0.5 bg-[#f2ca50]"></span>
+<span class="block w-6 h-0.5 bg-[#f2ca50]"></span>
+</button>
+<button class="primary-gradient text-on-primary font-bold py-2 px-6 rounded-full hover:scale-105 active:scale-90 transition-transform shadow-lg shadow-primary/20 hidden md:block">LOGIN</button>
+</div>
+<div class="bg-[#1c1b1b] h-[1px] w-full"></div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="hidden fixed inset-0 z-[60] bg-[#131313]/95 backdrop-blur-lg pt-24 px-8">
+<button class="absolute top-6 right-8 text-[#f2ca50] text-3xl font-bold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">&times;</button>
+<nav class="flex flex-col items-center gap-8 font-['Space_Grotesk'] font-bold tracking-tight uppercase text-lg">
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="index.html">CASINOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="bonos.html">BONOS</a>
+<a class="text-[#f2ca50]" href="simulador.html">SIMULADOR</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="guias.html">GUÍAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="noticias.html">NOTICIAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="reviews.html">ANÁLISIS</a>
+<a class="primary-gradient text-on-primary font-bold py-3 px-10 rounded-full mt-4" href="#">LOGIN</a>
+</nav>
+</div>
+
+<main class="max-w-7xl mx-auto px-6 pt-32 pb-12">
+
+<!-- Hero -->
+<header class="mb-12">
+<h1 class="font-headline text-5xl md:text-6xl font-bold tracking-tight mb-4">Simulador de <span class="text-primary">Wagering</span></h1>
+<p class="text-on-surface-variant text-lg max-w-2xl">Calculá cuánto necesitás apostar para liberar tu bono. Compará entre casinos y regiones para encontrar la mejor oferta real.</p>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="hidden fixed inset-0 z-[60] bg-[#131313]/95 backdrop-blur-lg pt-24 px-8">
+<button class="absolute top-6 right-8 text-[#f2ca50] text-3xl font-bold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">&times;</button>
+<nav class="flex flex-col items-center gap-8 font-['Space_Grotesk'] font-bold tracking-tight uppercase text-lg">
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="index.html">CASINOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="bonos.html">BONOS</a>
+<a class="text-[#f2ca50]" href="simulador.html">SIMULADOR</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="guias.html">GUÍAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="noticias.html">NOTICIAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="reviews.html">ANÁLISIS</a>
+<a class="primary-gradient text-on-primary font-bold py-3 px-10 rounded-full mt-4" href="#">LOGIN</a>
+</nav>
+</div>
+
+<!-- Main Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+<!-- ═══ LEFT: Controls ═══ -->
+<div class="lg:col-span-4 space-y-6">
+<div class="bg-surface-container-low p-8 rounded-xl space-y-8">
+
+<h2 class="text-xl font-headline font-semibold text-primary">Parámetros</h2>
+
+<!-- Casino Select -->
+<div class="space-y-3">
+<label class="block text-sm font-label text-on-surface-variant uppercase tracking-widest">Casino</label>
+<select id="casinoSelect" class="w-full bg-surface-container-high border-none rounded-lg py-4 px-4 text-on-background focus:ring-2 focus:ring-primary font-headline text-base">
+<option value="custom">Personalizado</option>
+<option value="betano-pba" selected>Betano — Prov. Buenos Aires</option>
+<option value="betano-caba">Betano — CABA</option>
+<option value="betano-mza">Betano — Mendoza</option>
+<option value="betsson">Betsson — Todas las prov.</option>
+<option value="betwarrior-pba">BetWarrior — PBA</option>
+<option value="betwarrior-resto">BetWarrior — Otras prov.</option>
+<option value="bet365">bet365 — PBA/CABA</option>
+</select>
+</div>
+
+<!-- Deposit Input -->
+<div class="space-y-3">
+<label class="block text-sm font-label text-on-surface-variant uppercase tracking-widest">Tu depósito (ARS)</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-primary font-bold text-lg">$</span>
+<input id="depositInput" class="w-full bg-surface-container-high border-none rounded-lg py-4 pl-10 text-on-background focus:ring-2 focus:ring-primary font-headline text-xl" type="number" value="10000" min="200" step="500"/>
+</div>
+</div>
+
+<!-- Bonus % -->
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<label class="text-sm font-label text-on-surface-variant uppercase tracking-widest">Bono (%)</label>
+<span id="bonusPctDisplay" class="text-primary font-headline font-bold text-xl">100%</span>
+</div>
+<input id="bonusPctSlider" class="w-full cursor-pointer" type="range" min="0" max="200" value="100" step="10"/>
+<div class="flex justify-between text-xs text-outline font-label"><span>0%</span><span>200%</span></div>
+</div>
+
+<!-- Wagering Multiplier -->
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<label class="text-sm font-label text-on-surface-variant uppercase tracking-widest">Wagering</label>
+<span id="wagerDisplay" class="text-primary font-headline font-bold text-xl">x5</span>
+</div>
+<input id="wagerSlider" class="w-full cursor-pointer" type="range" min="1" max="60" value="5"/>
+<div class="flex justify-between text-xs text-outline font-label"><span>x1</span><span>x60</span></div>
+</div>
+
+<!-- Wagering applies to -->
+<div class="space-y-3">
+<label class="block text-sm font-label text-on-surface-variant uppercase tracking-widest">Wagering se aplica sobre</label>
+<div class="grid grid-cols-2 gap-2">
+<button id="applyBono" class="wager-apply active flex items-center justify-center gap-2 p-3 bg-primary text-on-primary rounded-lg font-bold text-sm transition-all">
+<span class="material-symbols-outlined text-sm">redeem</span> Solo Bono
+</button>
+<button id="applyBoth" class="wager-apply flex items-center justify-center gap-2 p-3 bg-surface-container-high text-on-surface-variant rounded-lg font-medium text-sm hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined text-sm">account_balance</span> Dep + Bono
+</button>
+</div>
+</div>
+
+<!-- Calculate -->
+<button id="calcBtn" class="w-full py-5 secondary-gradient text-on-secondary font-bold text-lg rounded-full flex items-center justify-center gap-3 shadow-lg shadow-secondary/20 hover:scale-[1.02] active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">calculate</span>
+Calcular
+</button>
+
+</div>
+</div>
+
+<!-- ═══ RIGHT: Results ═══ -->
+<div class="lg:col-span-8 space-y-6">
+
+<!-- Metrics -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="bg-surface-container-low p-6 rounded-xl">
+<p class="text-[10px] text-outline uppercase tracking-wider mb-1 font-bold">Tu Depósito</p>
+<p id="metricDeposit" class="text-2xl font-headline font-bold text-on-background">$10.000</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-primary">
+<p class="text-[10px] text-outline uppercase tracking-wider mb-1 font-bold">Bono Recibido</p>
+<p id="metricBonus" class="text-2xl font-headline font-bold text-primary">$10.000</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-secondary">
+<p class="text-[10px] text-outline uppercase tracking-wider mb-1 font-bold">Total para Jugar</p>
+<p id="metricTotal" class="text-2xl font-headline font-bold text-secondary">$20.000</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl">
+<p class="text-[10px] text-outline uppercase tracking-wider mb-1 font-bold">Wagering</p>
+<p id="metricWager" class="text-2xl font-headline font-bold text-on-background">x5</p>
+</div>
+</div>
+
+<!-- Main Result Card -->
+<div id="resultCard" class="bg-surface-container-low p-10 rounded-xl result-glow text-center space-y-6">
+<div>
+<p class="text-sm text-on-surface-variant uppercase tracking-widest font-bold mb-2">Necesitás apostar un total de</p>
+<p id="resultAmount" class="text-6xl md:text-7xl font-headline font-bold text-primary">$50.000</p>
+<p class="text-sm text-on-surface-variant mt-2">para liberar el bono y poder retirar tus ganancias</p>
+</div>
+
+<!-- Visual context bar -->
+<div class="max-w-lg mx-auto">
+<div class="flex justify-between text-[10px] text-outline uppercase tracking-widest font-bold mb-2">
+<span>Tu depósito</span>
+<span>Apuestas necesarias</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-4 overflow-hidden">
+<div id="resultBar" class="h-full rounded-full primary-gradient transition-all duration-700" style="width:20%"></div>
+</div>
+<p id="resultMultiple" class="text-xs text-on-surface-variant mt-2">Tenés que apostar <strong class="text-primary">5 veces</strong> el monto de tu bono</p>
+</div>
+</div>
+
+<!-- Game Contribution Table -->
+<div class="bg-surface-container-low p-8 rounded-xl">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-lg font-headline font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">casino</span>
+¿Cuántas rondas necesitás?
+</h3>
+</div>
+<p class="text-sm text-on-surface-variant mb-6">No todos los juegos cuentan igual para el wagering. Así se ve el esfuerzo real por tipo de juego:</p>
+
+<div class="overflow-x-auto">
+<table class="w-full text-sm">
+<thead>
+<tr class="text-[10px] text-outline uppercase tracking-widest border-b border-outline-variant/20">
+<th class="text-left py-3 pr-4 font-bold">Tipo de Juego</th>
+<th class="text-left py-3 px-4 font-bold">Contribución</th>
+<th class="text-left py-3 px-4 font-bold">Apuestas Necesarias</th>
+<th class="text-left py-3 pl-4 font-bold">Rondas de $1.000</th>
+</tr>
+</thead>
+<tbody class="text-on-surface-variant">
+<tr class="border-b border-outline-variant/10">
+<td class="py-3 pr-4 font-bold text-on-surface flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">slot_machine</span>Slots</td>
+<td class="py-3 px-4"><span class="text-secondary font-bold">100%</span></td>
+<td id="slotsAmount" class="py-3 px-4 font-headline font-bold">$50.000</td>
+<td id="slotsRounds" class="py-3 pl-4">50 rondas</td>
+</tr>
+<tr class="border-b border-outline-variant/10">
+<td class="py-3 pr-4 font-bold text-on-surface flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">casino</span>Ruleta / Blackjack</td>
+<td class="py-3 px-4"><span class="text-primary font-bold">10%</span></td>
+<td id="tableAmount" class="py-3 px-4 font-headline font-bold">$500.000</td>
+<td id="tableRounds" class="py-3 pl-4">500 rondas</td>
+</tr>
+<tr class="border-b border-outline-variant/10">
+<td class="py-3 pr-4 font-bold text-on-surface flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">playing_cards</span>Baccarat</td>
+<td class="py-3 px-4"><span class="text-primary font-bold">10%</span></td>
+<td id="baccAmount" class="py-3 px-4 font-headline font-bold">$500.000</td>
+<td id="baccRounds" class="py-3 pl-4">500 rondas</td>
+</tr>
+<tr>
+<td class="py-3 pr-4 font-bold text-on-surface flex items-center gap-2"><span class="material-symbols-outlined text-error text-sm">rocket_launch</span>Crash Games</td>
+<td class="py-3 px-4"><span class="text-error font-bold">0%</span></td>
+<td id="crashAmount" class="py-3 px-4 font-headline font-bold text-error">No contribuye</td>
+<td id="crashRounds" class="py-3 pl-4 text-error">—</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<!-- Casino Comparison -->
+<div class="bg-surface-container-low p-8 rounded-xl">
+<h3 class="text-lg font-headline font-bold flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary">compare_arrows</span>
+Comparativa rápida con tu depósito
+</h3>
+<p class="text-sm text-on-surface-variant mb-6">Con un depósito de <strong id="compareDeposit" class="text-primary">$10.000</strong> y bono del 100%, así varía lo que necesitás apostar según el casino:</p>
+
+<div class="space-y-4" id="comparisonBars">
+<!-- Bars get generated by JS -->
+</div>
+</div>
+
+<!-- Insight -->
+<div class="bg-surface-container-low p-8 rounded-xl flex items-start gap-6">
+<div class="p-4 bg-primary/10 rounded-full shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl">lightbulb</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-background mb-2">¿Qué significa esto en la práctica?</h4>
+<p id="insightText" class="text-on-surface-variant text-sm leading-relaxed">
+Con un wagering x5 sobre un bono de $10.000, necesitás apostar $50.000 en total. Si apostás $1.000 por ronda en slots (contribución 100%), necesitás 50 rondas. No significa que perdés $50.000 — podés ganar y perder en cada ronda, y lo que importa es que el total apostado sume $50.000.
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<!-- Disclaimer -->
+<div class="mt-12 bg-surface-container p-6 rounded-xl border-l-4 border-primary/40 flex items-start gap-4">
+<span class="material-symbols-outlined text-outline">info</span>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+<span class="font-bold text-on-surface">Disclaimer:</span> Esta calculadora es informativa y educativa. Los cálculos se basan en los datos de wagering publicados por cada casino .bet.ar al momento de la verificación. Los términos y condiciones de cada bono pueden cambiar — verificá siempre en el sitio oficial del casino antes de activar un bono.
+</p>
+</div>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-16">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-2 md:grid-cols-4 gap-12">
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Secciones</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Casinos</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="bonos.html">Bonos</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="simulador.html">Simulador</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="guias.html">Guías</a></li></ul></div>
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Casinos</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">Betano</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">bet365</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">Betsson</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">BetWarrior</a></li></ul></div>
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Herramientas</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="simulador.html">Simulador Wagering</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="noticias.html">Noticias</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">Reviews</a></li></ul></div>
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Provincias</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Buenos Aires</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">CABA</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Córdoba</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Mendoza</a></li></ul></div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-white/5 flex flex-col items-center gap-4">
+<span class="text-xs text-neutral-400 font-headline font-bold tracking-wider uppercase">FORTUNIA</span>
+<p class="text-[11px] text-neutral-600 max-w-lg text-center leading-relaxed">Este sitio es informativo. No operamos ni promovemos apuestas. Solo listamos casinos con licencia .bet.ar verificada. El juego puede ser adictivo.</p>
+<span class="text-[10px] text-neutral-600 font-label tracking-widest uppercase">0800-444-4000 · Línea de Orientación al Jugador</span>
+</div>
+</footer>
+
+<!-- Mobile Nav -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 h-16 md:hidden bg-[#1c1b1b] shadow-[0_-4px_24px_rgba(0,0,0,0.5)] rounded-t-2xl">
+
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="index.html"><span class="material-symbols-outlined">casino</span><span class="text-[10px] font-semibold uppercase">Casinos</span></a>
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="bonos.html"><span class="material-symbols-outlined">redeem</span><span class="text-[10px] font-semibold uppercase">Bonos</span></a>
+<a class="flex flex-col items-center justify-center bg-[#f2ca50] text-[#3c2f00] rounded-xl px-3 py-1.5" href="simulador.html"><span class="material-symbols-outlined">calculate</span><span class="text-[10px] font-semibold uppercase">Simulador</span></a>
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="guias.html"><span class="material-symbols-outlined">menu_book</span><span class="text-[10px] font-semibold uppercase">Guías</span></a>
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="noticias.html"><span class="material-symbols-outlined">newspaper</span><span class="text-[10px] font-semibold uppercase">Noticias</span></a>
+</nav>
+
+<!-- Bottom padding for mobile nav -->
+<div class="h-16 md:hidden"></div>
+
+
+
+
+<script>
+// Casino presets from real scraped data
+const presets = {
+  'betano-pba':    { name:'Betano PBA',        pct:100, wager:5,  apply:'bono' },
+  'betano-caba':   { name:'Betano CABA',       pct:100, wager:5,  apply:'bono' },
+  'betano-mza':    { name:'Betano Mendoza',    pct:100, wager:3,  apply:'bono' },
+  'betsson':       { name:'Betsson',           pct:100, wager:8,  apply:'bono' },
+  'betwarrior-pba':{ name:'BetWarrior PBA',    pct:100, wager:8,  apply:'bono' },
+  'betwarrior-resto':{ name:'BetWarrior Otras',pct:100, wager:10, apply:'bono' },
+  'bet365':        { name:'bet365',            pct:100, wager:5,  apply:'bono' },
+};
+
+// Comparison data for the bar chart
+const comparisons = [
+  { name:'Betano Mendoza',    wager:3,  color:'#4ae183' },
+  { name:'Betano PBA/CABA',   wager:5,  color:'#4ae183' },
+  { name:'bet365',            wager:5,  color:'#4ae183' },
+  { name:'Betsson',           wager:8,  color:'#f2ca50' },
+  { name:'BetWarrior PBA',    wager:8,  color:'#f2ca50' },
+  { name:'BetWarrior Otras',  wager:10, color:'#ffb4ab' },
+];
+
+const $ = id => document.getElementById(id);
+const fmt = n => '$' + n.toLocaleString('es-AR');
+
+// Elements
+const casinoSelect = $('casinoSelect');
+const depositInput = $('depositInput');
+const bonusPctSlider = $('bonusPctSlider');
+const bonusPctDisplay = $('bonusPctDisplay');
+const wagerSlider = $('wagerSlider');
+const wagerDisplay = $('wagerDisplay');
+const applyBono = $('applyBono');
+const applyBoth = $('applyBoth');
+let applyMode = 'bono';
+
+// Slider live updates
+bonusPctSlider.addEventListener('input', () => { bonusPctDisplay.textContent = bonusPctSlider.value + '%'; });
+wagerSlider.addEventListener('input', () => { wagerDisplay.textContent = 'x' + wagerSlider.value; });
+
+// Apply mode toggle
+applyBono.addEventListener('click', () => {
+  applyMode = 'bono';
+  applyBono.className = 'wager-apply active flex items-center justify-center gap-2 p-3 bg-primary text-on-primary rounded-lg font-bold text-sm transition-all';
+  applyBoth.className = 'wager-apply flex items-center justify-center gap-2 p-3 bg-surface-container-high text-on-surface-variant rounded-lg font-medium text-sm hover:bg-surface-container-highest transition-all';
+});
+applyBoth.addEventListener('click', () => {
+  applyMode = 'both';
+  applyBoth.className = 'wager-apply active flex items-center justify-center gap-2 p-3 bg-primary text-on-primary rounded-lg font-bold text-sm transition-all';
+  applyBono.className = 'wager-apply flex items-center justify-center gap-2 p-3 bg-surface-container-high text-on-surface-variant rounded-lg font-medium text-sm hover:bg-surface-container-highest transition-all';
+});
+
+// Casino preset selection
+casinoSelect.addEventListener('change', () => {
+  const key = casinoSelect.value;
+  if(key !== 'custom' && presets[key]) {
+    const p = presets[key];
+    bonusPctSlider.value = p.pct; bonusPctDisplay.textContent = p.pct + '%';
+    wagerSlider.value = p.wager; wagerDisplay.textContent = 'x' + p.wager;
+    if(p.apply === 'bono') applyBono.click(); else applyBoth.click();
+    calculate();
+  }
+});
+
+// Calculate
+function calculate() {
+  const deposit = parseInt(depositInput.value) || 0;
+  const bonusPct = parseInt(bonusPctSlider.value);
+  const wager = parseInt(wagerSlider.value);
+  const bonus = Math.round(deposit * bonusPct / 100);
+  const total = deposit + bonus;
+  const base = applyMode === 'bono' ? bonus : total;
+  const totalWager = base * wager;
+
+  // Update metrics
+  $('metricDeposit').textContent = fmt(deposit);
+  $('metricBonus').textContent = fmt(bonus);
+  $('metricTotal').textContent = fmt(total);
+  $('metricWager').textContent = 'x' + wager;
+
+  // Main result
+  $('resultAmount').textContent = fmt(totalWager);
+  const barPct = Math.min((deposit / totalWager) * 100, 100);
+  $('resultBar').style.width = barPct + '%';
+  $('resultMultiple').innerHTML = 'Tenés que apostar <strong class="text-primary">' + wager + ' veces</strong> el monto ' + (applyMode === 'bono' ? 'de tu bono' : 'de tu depósito + bono');
+
+  // Game contribution table
+  $('slotsAmount').textContent = fmt(totalWager);
+  $('slotsRounds').textContent = Math.ceil(totalWager / 1000) + ' rondas';
+  $('tableAmount').textContent = fmt(totalWager * 10);
+  $('tableRounds').textContent = Math.ceil(totalWager * 10 / 1000).toLocaleString('es-AR') + ' rondas';
+  $('baccAmount').textContent = fmt(totalWager * 10);
+  $('baccRounds').textContent = Math.ceil(totalWager * 10 / 1000).toLocaleString('es-AR') + ' rondas';
+
+  // Comparison bars
+  const compareContainer = $('comparisonBars');
+  $('compareDeposit').textContent = fmt(deposit);
+  const maxWager = Math.max(...comparisons.map(c => c.wager));
+  compareContainer.innerHTML = comparisons.map(c => {
+    const amt = (deposit * bonusPct / 100) * c.wager;
+    const pct = (c.wager / maxWager) * 100;
+    return `
+      <div class="flex items-center gap-4">
+        <div class="w-40 shrink-0 text-right">
+          <span class="text-sm font-bold text-on-surface">${c.name}</span>
+          <span class="text-[10px] text-outline ml-2">x${c.wager}</span>
+        </div>
+        <div class="flex-grow">
+          <div class="w-full bg-surface-container-highest rounded-full h-6 overflow-hidden">
+            <div class="h-full rounded-full flex items-center justify-end pr-3 transition-all duration-700" style="width:${pct}%;background:${c.color}">
+              <span class="text-[10px] font-bold text-[#131313]">${fmt(amt)}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  // Insight text
+  const roundsBet = Math.ceil(totalWager / 1000);
+  $('insightText').innerHTML = `Con un wagering x${wager} sobre ${applyMode === 'bono' ? 'un bono' : 'depósito + bono'} de ${fmt(base)}, necesitás apostar ${fmt(totalWager)} en total. Si apostás $1.000 por ronda en slots (contribución 100%), necesitás <strong class="text-primary">${roundsBet} rondas</strong>. No significa que perdés ${fmt(totalWager)} — podés ganar y perder en cada ronda, y lo que importa es que el total apostado sume ${fmt(totalWager)}.`;
+
+  // Color the wager display based on level
+  const wagerEl = $('metricWager');
+  if(wager <= 5) wagerEl.className = 'text-2xl font-headline font-bold text-secondary';
+  else if(wager <= 10) wagerEl.className = 'text-2xl font-headline font-bold text-primary';
+  else wagerEl.className = 'text-2xl font-headline font-bold text-error';
+}
+
+$('calcBtn').addEventListener('click', calculate);
+depositInput.addEventListener('change', calculate);
+
+// Initial calculation
+calculate();
+</script>
+
+</body>
+</html>

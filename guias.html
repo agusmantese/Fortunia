@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Guías completas sobre casinos online en Argentina. Glosario de wagering, RTP, RNG y cómo jugar de forma responsable."/>
+<title>Guías y Estrategias — Fortunia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-bright":"#393939","on-secondary":"#003919","secondary-fixed":"#6bfe9c","background":"#131313","primary-container":"#d4af37","on-background":"#e5e2e1","surface-container-high":"#2a2a2a","on-surface-variant":"#d0c5af","on-surface":"#e5e2e1","on-primary":"#3c2f00","surface":"#131313","outline":"#99907c","outline-variant":"#4d4635","surface-container-highest":"#353534","secondary-container":"#06bb63","surface-container-lowest":"#0e0e0e","secondary":"#4ae183","primary-fixed":"#ffe088","surface-container":"#201f1f","surface-variant":"#353534","primary":"#f2ca50","surface-container-low":"#1c1b1b","error":"#ffb4ab","tertiary":"#a3d3ff","on-secondary-fixed":"#00210c"},fontFamily:{"headline":["Space Grotesk"],"body":["Manrope"],"label":["Manrope"]},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"}}}}
+</script>
+<style>
+.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;display:inline-block;vertical-align:middle}
+.primary-gradient{background:linear-gradient(135deg,#f2ca50 0%,#d4af37 100%)}
+.glass-effect{backdrop-filter:blur(12px)}
+.no-scrollbar::-webkit-scrollbar{display:none}
+html{scroll-behavior:smooth}
+.game-card{transition:transform 0.3s ease,box-shadow 0.3s ease}
+.game-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,0.4)}
+.game-card-img{transition:transform 0.5s ease}
+.game-card:hover .game-card-img{transform:scale(1.05)}
+.glossary-card{transition:border-color 0.3s ease,transform 0.2s ease}
+.glossary-card:hover{border-color:rgba(242,202,80,0.3);transform:translateY(-2px)}
+.detail-panel{max-height:0;overflow:hidden;transition:max-height 0.5s ease,opacity 0.3s ease;opacity:0}
+.detail-panel.open{max-height:3000px;opacity:1}
+</style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+
+<!-- Responsible Gaming -->
+<div class="bg-surface-container-low text-on-surface-variant text-[10px] md:text-xs py-2 px-4 text-center font-label tracking-widest uppercase">
+Solo para mayores de 18 años. Jugá con responsabilidad. Línea de orientación al jugador: 0800-444-4000.
+</div>
+
+<!-- Nav -->
+<header class="fixed top-0 w-full z-50 bg-[#131313] bg-opacity-60 backdrop-blur-md shadow-2xl shadow-black/50">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-black tracking-tighter text-[#f2ca50] uppercase font-headline">FORTUNIA</a>
+<nav class="hidden md:flex items-center space-x-8 font-['Space_Grotesk'] font-bold tracking-tight uppercase text-sm">
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="index.html">CASINOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="bonos.html">BONOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="simulador.html">SIMULADOR</a>
+<a class="text-[#f2ca50] border-b-2 border-[#f2ca50] pb-1" href="guias.html">GUÍAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="noticias.html">NOTICIAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="reviews.html">ANÁLISIS</a>
+</nav>
+<!-- Mobile Hamburger -->
+<button id="menuToggle" class="md:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5" onclick="document.getElementById(\'mobileMenu\').classList.toggle(\'hidden\')">
+<span class="block w-6 h-0.5 bg-[#f2ca50]"></span>
+<span class="block w-6 h-0.5 bg-[#f2ca50]"></span>
+<span class="block w-6 h-0.5 bg-[#f2ca50]"></span>
+</button>
+<button class="primary-gradient text-on-primary font-bold py-2 px-6 rounded-full hover:scale-105 active:scale-90 transition-transform shadow-lg shadow-primary/20 hidden md:block">LOGIN</button>
+</div>
+<div class="bg-[#1c1b1b] h-[1px] w-full"></div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="hidden fixed inset-0 z-[60] bg-[#131313]/95 backdrop-blur-lg pt-24 px-8">
+<button class="absolute top-6 right-8 text-[#f2ca50] text-3xl font-bold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">&times;</button>
+<nav class="flex flex-col items-center gap-8 font-['Space_Grotesk'] font-bold tracking-tight uppercase text-lg">
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="index.html">CASINOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="bonos.html">BONOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="simulador.html">SIMULADOR</a>
+<a class="text-[#f2ca50]" href="guias.html">GUÍAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="noticias.html">NOTICIAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="reviews.html">ANÁLISIS</a>
+<a class="primary-gradient text-on-primary font-bold py-3 px-10 rounded-full mt-4" href="#">LOGIN</a>
+</nav>
+</div>
+
+<main class="max-w-7xl mx-auto px-6 pt-32 pb-24">
+
+<!-- HERO -->
+<header class="text-center mb-20">
+<span class="text-[11px] font-label tracking-[0.3em] uppercase text-primary/70 font-bold mb-3 block">Academia de Elite</span>
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tight mb-5">Guías y Estrategias</h1>
+<p class="text-on-surface-variant text-lg max-w-2xl mx-auto">Dominá el arte del juego responsable con nuestras guías expertas. Desde mecánicas básicas hasta estrategias avanzadas para los jugadores más exigentes de Argentina.</p>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="hidden fixed inset-0 z-[60] bg-[#131313]/95 backdrop-blur-lg pt-24 px-8">
+<button class="absolute top-6 right-8 text-[#f2ca50] text-3xl font-bold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">&times;</button>
+<nav class="flex flex-col items-center gap-8 font-['Space_Grotesk'] font-bold tracking-tight uppercase text-lg">
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="index.html">CASINOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="bonos.html">BONOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="simulador.html">SIMULADOR</a>
+<a class="text-[#f2ca50]" href="guias.html">GUÍAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="noticias.html">NOTICIAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="reviews.html">ANÁLISIS</a>
+<a class="primary-gradient text-on-primary font-bold py-3 px-10 rounded-full mt-4" href="#">LOGIN</a>
+</nav>
+</div>
+
+<!-- CÓMO JUGAR -->
+<section id="como-jugar" class="mb-24">
+<h2 class="font-headline text-2xl md:text-3xl font-bold tracking-tight mb-2 italic">Cómo Jugar</h2>
+<div class="w-12 h-[2px] bg-primary/40 mb-10"></div>
+
+<!-- Main 3 cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+
+<!-- Ruleta -->
+<div class="game-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10 cursor-pointer" onclick="toggleGame('ruleta')">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#2a1a0a] to-[#1a0f05]">
+<img src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?w=600&h=400&fit=crop&q=80" alt="Ruleta de casino" class="game-card-img w-full h-full object-cover" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#201f1f] via-transparent to-transparent"></div>
+</div>
+<div class="p-5">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary/60 text-sm">casino</span>
+<span class="text-[10px] font-label tracking-[0.2em] uppercase text-on-surface-variant/60 font-bold">Mesa</span>
+</div>
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">Ruleta</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Aprendé las diferencias entre la ruleta Americana, Europea y Francesa, y cómo gestionar tus apuestas externas.</p>
+<span class="text-primary font-bold text-sm inline-flex items-center gap-1">Leer Guía <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+
+<!-- Blackjack -->
+<div class="game-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10 cursor-pointer" onclick="toggleGame('blackjack')">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#0a1a0a] to-[#0a120a]">
+<img src="https://images.unsplash.com/photo-1541278107931-e006523892df?w=600&h=400&fit=crop&q=80" alt="Mesa de Blackjack" class="game-card-img w-full h-full object-cover" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#201f1f] via-transparent to-transparent"></div>
+</div>
+<div class="p-5">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary/60 text-sm">style</span>
+<span class="text-[10px] font-label tracking-[0.2em] uppercase text-on-surface-variant/60 font-bold">Cartas</span>
+</div>
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">Blackjack</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Dominá la tabla de estrategia básica para reducir la ventaja de la casa al mínimo posible en cada mano.</p>
+<span class="text-primary font-bold text-sm inline-flex items-center gap-1">Leer Guía <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+
+<!-- Slots -->
+<div class="game-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10 cursor-pointer" onclick="toggleGame('slots')">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#1a0a1a] to-[#120a12]">
+<img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=600&h=400&fit=crop&q=80" alt="Tragamonedas" class="game-card-img w-full h-full object-cover" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#201f1f] via-transparent to-transparent"></div>
+</div>
+<div class="p-5">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary/60 text-sm">slot_machine</span>
+<span class="text-[10px] font-label tracking-[0.2em] uppercase text-on-surface-variant/60 font-bold">Azar</span>
+</div>
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">Slots</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Entendé la volatilidad, las líneas de pago, y cómo funcionan los jackpots progresivos en las tragamonedas modernas.</p>
+<span class="text-primary font-bold text-sm inline-flex items-center gap-1">Leer Guía <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+</div>
+
+<!-- Secondary cards -->
+<div class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-8">
+<div class="game-card bg-surface-container rounded-xl border border-outline-variant/10 cursor-pointer p-4 text-center" onclick="toggleGame('baccarat')">
+<span class="text-2xl block mb-2">💎</span>
+<h3 class="font-headline font-bold text-on-surface text-sm mb-1">Baccarat</h3>
+<span class="text-[10px] text-on-surface-variant/60 font-label uppercase tracking-wider">Mesa</span>
+</div>
+<div class="game-card bg-surface-container rounded-xl border border-outline-variant/10 cursor-pointer p-4 text-center" onclick="toggleGame('crash')">
+<span class="text-2xl block mb-2">🚀</span>
+<h3 class="font-headline font-bold text-on-surface text-sm mb-1">Crash Games</h3>
+<span class="text-[10px] text-on-surface-variant/60 font-label uppercase tracking-wider">Azar</span>
+</div>
+<div class="game-card bg-surface-container rounded-xl border border-outline-variant/10 cursor-pointer p-4 text-center" onclick="toggleGame('deportes')">
+<span class="text-2xl block mb-2">⚽</span>
+<h3 class="font-headline font-bold text-on-surface text-sm mb-1">Deportivas</h3>
+<span class="text-[10px] text-on-surface-variant/60 font-label uppercase tracking-wider">Deportes</span>
+</div>
+<div class="game-card bg-surface-container rounded-xl border border-outline-variant/10 cursor-pointer p-4 text-center" onclick="toggleGame('live')">
+<span class="text-2xl block mb-2">🎥</span>
+<h3 class="font-headline font-bold text-on-surface text-sm mb-1">Live Casino</h3>
+<span class="text-[10px] text-on-surface-variant/60 font-label uppercase tracking-wider">En vivo</span>
+</div>
+<div class="game-card bg-surface-container rounded-xl border border-outline-variant/10 cursor-pointer p-4 text-center" onclick="toggleGame('poker')">
+<span class="text-2xl block mb-2">♠️</span>
+<h3 class="font-headline font-bold text-on-surface text-sm mb-1">Poker</h3>
+<span class="text-[10px] text-on-surface-variant/60 font-label uppercase tracking-wider">Cartas</span>
+</div>
+</div>
+
+<!-- Expandable detail panels -->
+<div id="gameDetails">
+
+<div id="detail-ruleta" class="detail-panel bg-surface-container-high rounded-2xl border border-primary/20 mb-4"><div class="p-6 md:p-8">
+<div class="flex items-center justify-between mb-6"><h3 class="font-headline text-2xl font-bold text-on-surface">Ruleta — Reglas Completas</h3><button onclick="toggleGame('ruleta')" class="text-outline hover:text-on-surface"><span class="material-symbols-outlined">close</span></button></div>
+<div class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<p>Una rueda gira con casillas numeradas del 0 al 36 (europea) o 0-36 más 00 (americana). El crupier lanza una bolita que cae en un número. Si apostaste a ese número o grupo, ganás.</p>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface text-base mb-3">Tipos de apuesta y pagos</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+<div class="flex justify-between py-2 border-b border-outline-variant/10"><span>Pleno (número)</span><span class="text-primary font-bold">35:1</span></div>
+<div class="flex justify-between py-2 border-b border-outline-variant/10"><span>Rojo/Negro</span><span class="text-primary font-bold">1:1</span></div>
+<div class="flex justify-between py-2 border-b border-outline-variant/10"><span>Par/Impar</span><span class="text-primary font-bold">1:1</span></div>
+<div class="flex justify-between py-2 border-b border-outline-variant/10"><span>1-18 / 19-36</span><span class="text-primary font-bold">1:1</span></div>
+<div class="flex justify-between py-2 border-b border-outline-variant/10"><span>Docena</span><span class="text-primary font-bold">2:1</span></div>
+<div class="flex justify-between py-2"><span>Columna</span><span class="text-primary font-bold">2:1</span></div>
+</div></div>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface mb-2">Europea vs Americana</p><p>Europea: un solo 0 (house edge 2.7%). Americana: 0 y 00 (house edge 5.26%). Siempre elegí la europea.</p></div>
+<div class="bg-primary/5 border border-primary/20 rounded-xl p-4"><span class="text-primary font-bold">Wagering:</span> Contribuye 10-20% en la mayoría de casinos argentinos.</div>
+</div></div></div>
+
+<div id="detail-blackjack" class="detail-panel bg-surface-container-high rounded-2xl border border-primary/20 mb-4"><div class="p-6 md:p-8">
+<div class="flex items-center justify-between mb-6"><h3 class="font-headline text-2xl font-bold text-on-surface">Blackjack — Reglas Completas</h3><button onclick="toggleGame('blackjack')" class="text-outline hover:text-on-surface"><span class="material-symbols-outlined">close</span></button></div>
+<div class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<p>Sumá lo más cerca de 21 sin pasarte, y ganá a la mano del crupier. No jugás contra otros — solo contra la casa.</p>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface mb-2">Valor de las cartas</p><p>2-10: su número. J, Q, K: valen 10. As: vale 1 u 11 según convenga.</p></div>
+<div class="bg-surface-container rounded-xl p-5 space-y-2"><p class="font-bold text-on-surface mb-2">Cómo se juega</p>
+<p>1. Hacés tu apuesta. 2. Recibís 2 cartas boca arriba; el crupier recibe 1 visible y 1 oculta.</p>
+<p>3. <strong class="text-primary">Pedir (Hit)</strong> = otra carta. <strong class="text-primary">Plantarte (Stand)</strong> = quedarte. <strong class="text-primary">Doblar (Double)</strong> = duplicar apuesta, 1 carta más. <strong class="text-primary">Separar (Split)</strong> = dividir par en 2 manos.</p>
+<p>4. El crupier pide con 16 o menos, se planta con 17+. Si tu mano supera la suya sin pasarte de 21, ganás.</p></div>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface mb-2">Pagos</p><p>Blackjack natural (As + 10) = <strong class="text-primary">3:2</strong>. Mano ganadora = <strong class="text-primary">1:1</strong>. Empate = devuelve apuesta.</p></div>
+<div class="bg-[#ffb4ab]/5 border border-[#ffb4ab]/20 rounded-xl p-4"><span class="text-[#ffb4ab] font-bold">Wagering:</span> Contribuye solo 5-10%. Las slots son más eficientes para liberar bonos.</div>
+</div></div></div>
+
+<div id="detail-slots" class="detail-panel bg-surface-container-high rounded-2xl border border-primary/20 mb-4"><div class="p-6 md:p-8">
+<div class="flex items-center justify-between mb-6"><h3 class="font-headline text-2xl font-bold text-on-surface">Slots — Reglas Completas</h3><button onclick="toggleGame('slots')" class="text-outline hover:text-on-surface"><span class="material-symbols-outlined">close</span></button></div>
+<div class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<p>Elegís cuánto apostar, presionás "Girar" y los rodillos generan una combinación aleatoria. Si los símbolos se alinean en una línea de pago, ganás.</p>
+<div class="bg-surface-container rounded-xl p-5 space-y-2"><p class="font-bold text-on-surface mb-2">Símbolos especiales</p>
+<p><strong class="text-primary">Wild:</strong> Reemplaza otros símbolos. <strong class="text-primary">Scatter:</strong> Activa bonificaciones con 3+ apariciones. <strong class="text-primary">Multiplicador:</strong> Multiplica ganancias (x2, x5, x10...).</p></div>
+<div class="bg-surface-container rounded-xl p-5 space-y-2"><p class="font-bold text-on-surface mb-2">Tipos</p>
+<p><strong class="text-primary">Clásicas:</strong> 3 rodillos. <strong class="text-primary">Video Slots:</strong> 5+ rodillos, las más comunes. <strong class="text-primary">Megaways:</strong> Hasta 117.649 formas de ganar. <strong class="text-primary">Jackpot Progresivo:</strong> Premio acumulado que crece con cada apuesta.</p></div>
+<div class="bg-primary/5 border border-primary/20 rounded-xl p-4"><span class="text-primary font-bold">Wagering:</span> Contribuyen 100% en todos los casinos argentinos. El juego más eficiente para liberar bonos.</div>
+</div></div></div>
+
+<div id="detail-baccarat" class="detail-panel bg-surface-container-high rounded-2xl border border-primary/20 mb-4"><div class="p-6 md:p-8">
+<div class="flex items-center justify-between mb-6"><h3 class="font-headline text-2xl font-bold text-on-surface">Baccarat — Reglas Completas</h3><button onclick="toggleGame('baccarat')" class="text-outline hover:text-on-surface"><span class="material-symbols-outlined">close</span></button></div>
+<div class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<p>Apostás a Jugador, Banca o Empate. No tomás decisiones — las cartas se reparten según reglas automáticas. La mano más cercana a 9 gana.</p>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface mb-2">Cartas</p><p>2-9: su valor. 10 y figuras: 0. As: 1. Si pasa de 9, cuenta solo el dígito de unidades (7+8=15→5).</p></div>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface mb-2">Pagos</p><p><strong class="text-primary">Jugador:</strong> 1:1. <strong class="text-primary">Banca:</strong> 0.95:1 (5% comisión). <strong class="text-primary">Empate:</strong> 8:1 (house edge &gt;14%, evitar).</p></div>
+<div class="bg-primary/5 border border-primary/20 rounded-xl p-4"><span class="text-primary font-bold">Consejo:</span> Apostar siempre a la Banca es la mejor estrategia estadística.</div>
+</div></div></div>
+
+<div id="detail-crash" class="detail-panel bg-surface-container-high rounded-2xl border border-primary/20 mb-4"><div class="p-6 md:p-8">
+<div class="flex items-center justify-between mb-6"><h3 class="font-headline text-2xl font-bold text-on-surface">Crash Games — Reglas Completas</h3><button onclick="toggleGame('crash')" class="text-outline hover:text-on-surface"><span class="material-symbols-outlined">close</span></button></div>
+<div class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<p>Un multiplicador sube desde x1.00 y vos tenés que cobrar antes de que crashee. Si no cobrás a tiempo, perdés la apuesta.</p>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface mb-2">Ejemplo</p><p>Apostás $1.000. Cobrás en x3.50 → recibís $3.500. Si esperás y crashea en x4.20, perdés los $1.000.</p></div>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface mb-2">Juegos populares</p><p>Aviator (Spribe), Spaceman (Pragmatic Play), JetX.</p></div>
+<div class="bg-[#ffb4ab]/5 border border-[#ffb4ab]/20 rounded-xl p-4"><span class="text-[#ffb4ab] font-bold">Atención:</span> Contribuyen 0% al wagering en algunos casinos (ej: BetWarrior).</div>
+</div></div></div>
+
+<div id="detail-deportes" class="detail-panel bg-surface-container-high rounded-2xl border border-primary/20 mb-4"><div class="p-6 md:p-8">
+<div class="flex items-center justify-between mb-6"><h3 class="font-headline text-2xl font-bold text-on-surface">Apuestas Deportivas — Reglas Completas</h3><button onclick="toggleGame('deportes')" class="text-outline hover:text-on-surface"><span class="material-symbols-outlined">close</span></button></div>
+<div class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<p>Apostás a resultados de eventos deportivos con cuotas decimales. Cuota 2.50 = apostás $1.000 y ganás → recibís $2.500.</p>
+<div class="bg-surface-container rounded-xl p-5 space-y-2"><p class="font-bold text-on-surface mb-2">Tipos de apuesta</p>
+<p><strong class="text-primary">1X2:</strong> Local/Empate/Visitante. <strong class="text-primary">Over/Under:</strong> Más/menos de X goles. <strong class="text-primary">Hándicap:</strong> Ventaja virtual. <strong class="text-primary">Combinada:</strong> Varias en una, todo acierta o perdés. <strong class="text-primary">En vivo:</strong> Durante el partido.</p></div>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface mb-2">Cuota mínima para wagering</p><p>Betano Mendoza: <strong class="text-[#4ae183]">1.65</strong>. bet365: <strong class="text-[#f2ca50]">1.20</strong>. Codere: <strong class="text-[#ffb4ab]">2.50</strong>.</p></div>
+</div></div></div>
+
+<div id="detail-live" class="detail-panel bg-surface-container-high rounded-2xl border border-primary/20 mb-4"><div class="p-6 md:p-8">
+<div class="flex items-center justify-between mb-6"><h3 class="font-headline text-2xl font-bold text-on-surface">Live Casino y Game Shows</h3><button onclick="toggleGame('live')" class="text-outline hover:text-on-surface"><span class="material-symbols-outlined">close</span></button></div>
+<div class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<p>Crupier real en vivo por video HD. Ruleta, blackjack, baccarat y game shows (Crazy Time, Monopoly Live). Podés chatear con el crupier.</p>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface mb-2">Proveedores en Argentina</p><p><strong class="text-primary">Evolution:</strong> Líder mundial, en Betsson, Betano, BetWarrior. <strong class="text-primary">Pragmatic Play Live:</strong> Mega Roulette, Sweet Bonanza Candyland.</p></div>
+<div class="bg-primary/5 border border-primary/20 rounded-xl p-4"><span class="text-primary font-bold">Dato:</span> Apuestas mínimas más altas que en juegos digitales. Requiere buena conexión.</div>
+</div></div></div>
+
+<div id="detail-poker" class="detail-panel bg-surface-container-high rounded-2xl border border-primary/20 mb-4"><div class="p-6 md:p-8">
+<div class="flex items-center justify-between mb-6"><h3 class="font-headline text-2xl font-bold text-on-surface">Poker Online</h3><button onclick="toggleGame('poker')" class="text-outline hover:text-on-surface"><span class="material-symbols-outlined">close</span></button></div>
+<div class="space-y-4 text-sm text-on-surface-variant leading-relaxed">
+<p>Competís contra otros jugadores, no contra la casa. El casino cobra comisión (rake). Es el juego con más habilidad.</p>
+<div class="bg-surface-container rounded-xl p-5 space-y-2"><p class="font-bold text-on-surface mb-2">Texas Hold'em</p>
+<p>1. Recibís 2 cartas privadas. 2. Se reparten 5 comunitarias en 3 rondas. 3. Apostás, igualás, subís o te retirás. 4. Mejor combinación de 5 cartas gana.</p></div>
+<div class="bg-surface-container rounded-xl p-5"><p class="font-bold text-on-surface mb-2">Disponibilidad</p><p><strong class="text-primary">bet365</strong> (sala dedicada) y <strong class="text-primary">Casino Club</strong> (torneos). Betsson y Betano no lo ofrecen.</p></div>
+</div></div></div>
+
+</div>
+</section>
+
+<!-- GLOSARIO -->
+<section id="glosario" class="mb-24">
+<h2 class="font-headline text-2xl md:text-3xl font-bold tracking-tight mb-2">Glosario del Jugador</h2>
+<p class="text-on-surface-variant text-sm mb-2">Entender el lenguaje del casino es fundamental para aprovechar los bonos y jugar con conocimiento.</p>
+<div class="w-12 h-[2px] bg-primary/40 mb-10"></div>
+
+<!-- Featured 4 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-2xl p-6 cursor-pointer" onclick="toggleGlossary(this)">
+<div class="flex items-start justify-between mb-3"><h3 class="font-headline font-bold text-primary text-2xl">RTP</h3><span class="material-symbols-outlined text-outline text-sm">percent</span></div>
+<p class="font-headline font-semibold text-on-surface text-sm mb-2">Return to Player</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">El porcentaje teórico de dinero que un juego devuelve a los jugadores a largo plazo. Un RTP del 96% significa que por cada $100 apostados, la máquina devuelve $96.</p>
+<div class="glossary-extra hidden mt-4 pt-4 border-t border-outline-variant/10 space-y-3 text-sm text-on-surface-variant">
+<div class="grid grid-cols-3 gap-3"><div class="bg-surface-container-high rounded-lg p-3 text-center"><span class="text-[#ffb4ab] font-headline font-bold text-lg block">&lt;94%</span><span class="text-xs">Bajo</span></div><div class="bg-surface-container-high rounded-lg p-3 text-center"><span class="text-[#f2ca50] font-headline font-bold text-lg block">94-96%</span><span class="text-xs">Medio</span></div><div class="bg-surface-container-high rounded-lg p-3 text-center"><span class="text-[#4ae183] font-headline font-bold text-lg block">&gt;96%</span><span class="text-xs">Alto</span></div></div>
+<p>Es un promedio a largo plazo, no una garantía por sesión. La volatilidad determina la distribución: alta = premios grandes pero espaciados; baja = ganancias chicas pero frecuentes (ideal para wagering).</p>
+</div>
+<div class="flex items-center gap-2 mt-3"><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline font-bold px-2 py-1 bg-surface-container-high rounded">Requisito de Retiro</span></div>
+</div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-2xl p-6 cursor-pointer" onclick="toggleGlossary(this)">
+<div class="flex items-start justify-between mb-3"><h3 class="font-headline font-bold text-[#f2ca50] text-2xl">WAGERING</h3><span class="material-symbols-outlined text-outline text-sm">calculate</span></div>
+<p class="font-headline font-semibold text-on-surface text-sm mb-2">También conocido como "Requisito de Apuesta"</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Es la cantidad de veces que debés apostar el dinero de un bono antes de poder retirar las ganancias. Si recibís $10.000 con wagering x30, debés apostar un total de $300.000.</p>
+<div class="glossary-extra hidden mt-4 pt-4 border-t border-outline-variant/10 space-y-3 text-sm text-on-surface-variant">
+<p class="font-bold text-on-surface">Wagering real en casinos argentinos:</p>
+<div class="space-y-2">
+<div class="flex justify-between py-1.5 border-b border-outline-variant/10"><span>EasyBet (PBA)</span><span class="text-[#4ae183] font-bold font-headline">x1</span></div>
+<div class="flex justify-between py-1.5 border-b border-outline-variant/10"><span>Bplay (CABA)</span><span class="text-[#4ae183] font-bold font-headline">x2.5</span></div>
+<div class="flex justify-between py-1.5 border-b border-outline-variant/10"><span>Betano (Mendoza) </span><span class="text-[#4ae183] font-bold font-headline">x3</span></div>
+<div class="flex justify-between py-1.5 border-b border-outline-variant/10"><span>Betano (PBA) / bet365</span><span class="text-[#f2ca50] font-bold font-headline">x5</span></div>
+<div class="flex justify-between py-1.5 border-b border-outline-variant/10"><span>Betsson / BetWarrior (PBA)</span><span class="text-[#f2ca50] font-bold font-headline">x8</span></div>
+<div class="flex justify-between py-1.5"><span>BetWarrior casino / Bplay MZA</span><span class="text-[#ffb4ab] font-bold font-headline">x52–x55</span></div>
+</div>
+<p class="mt-2">Contribución por juego: slots 100%, ruleta 10-20%, blackjack 5-10%, crash a veces 0%.</p>
+</div>
+<div class="flex items-center gap-2 mt-3"><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline font-bold px-2 py-1 bg-surface-container-high rounded">Requisito de Retiro</span><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline font-bold px-2 py-1 bg-surface-container-high rounded">Términos del Bono</span></div>
+</div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-2xl p-6 cursor-pointer" onclick="toggleGlossary(this)">
+<div class="flex items-start justify-between mb-3"><h3 class="font-headline font-bold text-on-surface text-2xl">Rollover</h3><span class="material-symbols-outlined text-outline text-sm">sync</span></div>
+<p class="text-on-surface-variant text-sm leading-relaxed">Término similar al wagering, usado frecuentemente en apuestas deportivas. Se refiere a la rotación necesaria para liberar un saldo restringido. Suele tener cuotas mínimas asociadas.</p>
+<div class="glossary-extra hidden mt-4 pt-4 border-t border-outline-variant/10 space-y-3 text-sm text-on-surface-variant">
+<p>En deportes, el rollover exige una cuota mínima para que cada apuesta cuente:</p>
+<div class="space-y-2">
+<div class="flex justify-between py-1.5 border-b border-outline-variant/10"><span>bet365</span><span class="font-bold font-headline">≥ 1.20</span></div>
+<div class="flex justify-between py-1.5 border-b border-outline-variant/10"><span>Betano (Mendoza)</span><span class="font-bold font-headline">≥ 1.65</span></div>
+<div class="flex justify-between py-1.5"><span>Codere</span><span class="font-bold font-headline">≥ 2.50</span></div>
+</div></div>
+</div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-2xl p-6 cursor-pointer" onclick="toggleGlossary(this)">
+<div class="flex items-start justify-between mb-3"><h3 class="font-headline font-bold text-on-surface text-2xl">RNG</h3><span class="material-symbols-outlined text-outline text-sm">shuffle</span></div>
+<p class="font-headline font-semibold text-on-surface text-sm mb-2">Random Number Generator</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">El cerebro de cada juego de casino. Un algoritmo que genera secuencias de números aleatorios para garantizar que cada giro de slot o mano de cartas sea 100% impredecible.</p>
+<div class="glossary-extra hidden mt-4 pt-4 border-t border-outline-variant/10 space-y-3 text-sm text-on-surface-variant">
+<p>Los reguladores provinciales (LOTBA, IPLyC) exigen certificación por laboratorios independientes.</p>
+<p>La "falacia del jugador" es creer que resultados pasados influyen en los siguientes. Cada tirada es completamente independiente.</p>
+</div>
+</div>
+</div>
+
+<!-- More terms -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">Bankroll</h3><p class="text-on-surface-variant text-xs">El total de dinero que destinás exclusivamente para apostar.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">Nunca apostés plata que necesitás para otras cosas. Cada apuesta: 1-5% del bankroll total.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">Bono sin depósito</h3><p class="text-on-surface-variant text-xs">Se acredita solo por registrarte, sin depositar dinero.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">Betano ofrece giros gratis con códigos CONFIA, 300GIROS y DARIO. Wagering alto y tope de retiro.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">Cashback</h3><p class="text-on-surface-variant text-xs">Devolución de un porcentaje de tus pérdidas netas.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">Se calcula semanalmente. EasyBet usa GoS Points como cashback progresivo.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">Contribución</h3><p class="text-on-surface-variant text-xs">% que cada juego aporta al wagering del bono.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">Slots: 100%. Ruleta: 10-20%. Blackjack: 5-10%. Crash: a veces 0%. Siempre verificá los T&C.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">Freebet</h3><p class="text-on-surface-variant text-xs">Apuesta gratuita para deportes. Solo cobrás la ganancia.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">Codere y BetWarrior las ofrecen como bono de bienvenida en Argentina.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">Giros gratis</h3><p class="text-on-surface-variant text-xs">Tiradas gratuitas en tragamonedas.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">Ganancias se acreditan como saldo de bono con wagering propio. Betano: hasta 300 giros sin depósito.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">House Edge</h3><p class="text-on-surface-variant text-xs">La ventaja matemática del casino sobre el jugador.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">Opuesto al RTP. Si RTP es 96%, house edge es 4%. Cuanto menor, mejor para vos.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">KYC</h3><p class="text-on-surface-variant text-xs">Verificación de identidad obligatoria antes del primer retiro.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">Foto de DNI + comprobante de domicilio. Obligatorio en todos los .bet.ar por regulación.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">Volatilidad</h3><p class="text-on-surface-variant text-xs">Frecuencia y tamaño de los pagos de un juego.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">Baja = chicas y frecuentes (ideal para wagering). Alta = grandes pero espaciadas. Media = equilibrio.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">Autoexclusión</h3><p class="text-on-surface-variant text-xs">Bloquearte el acceso al casino voluntariamente.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">24 horas, 1 semana, 1 mes o permanente. Obligatorio en todas las plataformas .bet.ar. Línea de ayuda: 0800-444-4000.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">Jackpot Progresivo</h3><p class="text-on-surface-variant text-xs">Premio que crece con cada apuesta de todos los jugadores.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">El pozo sube hasta que alguien lo gana. Puede llegar a montos millonarios. Disponible en la mayoría de .bet.ar.</div></div>
+
+<div class="glossary-card bg-surface-container border border-outline-variant/15 rounded-xl p-5 cursor-pointer" onclick="toggleGlossary(this)"><h3 class="font-headline font-bold text-on-surface text-base mb-1">Wild / Scatter</h3><p class="text-on-surface-variant text-xs">Símbolos especiales de las tragamonedas.</p><div class="glossary-extra hidden mt-3 pt-3 border-t border-outline-variant/10 text-xs text-on-surface-variant">Wild reemplaza otros símbolos. Scatter activa bonificaciones o giros gratis con 3+ apariciones en los rodillos.</div></div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="mb-16">
+<div class="bg-surface-container-high border border-outline-variant/15 rounded-2xl p-8 md:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+<div><h2 class="font-headline text-2xl md:text-3xl font-bold tracking-tight mb-2">¿Listo para aplicar tu conocimiento?</h2><p class="text-on-surface-variant text-sm max-w-lg">Explorá nuestra lista curada de casinos verificados en Argentina con los mejores bonos de bienvenida.</p></div>
+<a href="index.html" class="primary-gradient text-on-primary font-bold py-3 px-8 rounded-full hover:scale-105 active:scale-95 transition-transform shadow-lg shadow-primary/20 whitespace-nowrap text-sm">Ver Casinos Recomendados</a>
+</div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-16">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-2 md:grid-cols-4 gap-12">
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Secciones</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Casinos</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="bonos.html">Bonos</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="simulador.html">Simulador</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="guias.html">Guías</a></li></ul></div>
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Casinos</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">Betano</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">bet365</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">Betsson</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">BetWarrior</a></li></ul></div>
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Herramientas</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="simulador.html">Simulador Wagering</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="noticias.html">Noticias</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">Reviews</a></li></ul></div>
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Provincias</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Buenos Aires</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">CABA</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Córdoba</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Mendoza</a></li></ul></div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-white/5 flex flex-col items-center gap-4">
+<span class="text-xs text-neutral-400 font-headline font-bold tracking-wider uppercase">FORTUNIA</span>
+<p class="text-[11px] text-neutral-600 max-w-lg text-center leading-relaxed">Este sitio es informativo. No operamos ni promovemos apuestas. Solo listamos casinos con licencia .bet.ar verificada. El juego puede ser adictivo.</p>
+<span class="text-[10px] text-neutral-600 font-label tracking-widest uppercase">0800-444-4000 · Línea de Orientación al Jugador</span>
+</div>
+</footer>
+
+<!-- Mobile Nav -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 h-16 md:hidden bg-[#1c1b1b] shadow-[0_-4px_24px_rgba(0,0,0,0.5)] rounded-t-2xl">
+
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="index.html"><span class="material-symbols-outlined">casino</span><span class="text-[10px] font-semibold uppercase">Casinos</span></a>
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="bonos.html"><span class="material-symbols-outlined">redeem</span><span class="text-[10px] font-semibold uppercase">Bonos</span></a>
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="simulador.html"><span class="material-symbols-outlined">calculate</span><span class="text-[10px] font-semibold uppercase">Simulador</span></a>
+<a class="flex flex-col items-center justify-center bg-[#f2ca50] text-[#3c2f00] rounded-xl px-3 py-1.5" href="guias.html"><span class="material-symbols-outlined">menu_book</span><span class="text-[10px] font-semibold uppercase">Guías</span></a>
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="noticias.html"><span class="material-symbols-outlined">newspaper</span><span class="text-[10px] font-semibold uppercase">Noticias</span></a>
+</nav>
+
+<!-- Bottom padding for mobile nav -->
+<div class="h-16 md:hidden"></div>
+
+
+
+
+<script>
+function toggleGame(game){
+  const panel=document.getElementById('detail-'+game);
+  if(!panel)return;
+  document.querySelectorAll('.detail-panel').forEach(p=>{if(p.id!=='detail-'+game)p.classList.remove('open')});
+  if(panel.classList.contains('open')){panel.classList.remove('open')}
+  else{panel.classList.add('open');setTimeout(()=>{panel.scrollIntoView({behavior:'smooth',block:'nearest'})},100)}
+}
+function toggleGlossary(card){
+  const extra=card.querySelector('.glossary-extra');
+  if(extra)extra.classList.toggle('hidden');
+}
+</script>
+</body>
+</html>

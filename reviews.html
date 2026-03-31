@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Análisis completos de casinos online con licencia .bet.ar en Argentina. Análisis por provincia, bonos, pagos y catálogo de juegos."/>
+<title>Análisis de Casinos — Fortunia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-bright":"#393939","on-secondary":"#003919","secondary-fixed":"#6bfe9c","background":"#131313","primary-container":"#d4af37","on-background":"#e5e2e1","surface-container-high":"#2a2a2a","on-surface-variant":"#d0c5af","on-surface":"#e5e2e1","on-primary":"#3c2f00","surface":"#131313","outline":"#99907c","outline-variant":"#4d4635","surface-container-highest":"#353534","secondary-container":"#06bb63","surface-container-lowest":"#0e0e0e","secondary":"#4ae183","primary-fixed":"#ffe088","surface-container":"#201f1f","surface-variant":"#353534","primary":"#f2ca50","surface-container-low":"#1c1b1b","error":"#ffb4ab","tertiary":"#a3d3ff","on-secondary-fixed":"#00210c"},fontFamily:{"headline":["Space Grotesk"],"body":["Manrope"],"label":["Manrope"]}}}}
+</script>
+<style>
+.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;display:inline-block;vertical-align:middle}
+.primary-gradient{background:linear-gradient(135deg,#f2ca50 0%,#d4af37 100%)}
+.glass-effect{backdrop-filter:blur(12px)}
+html{scroll-behavior:smooth}
+.casino-card{transition:transform 0.3s ease,box-shadow 0.3s ease}
+.casino-card:hover{transform:translateY(-4px);box-shadow:0 16px 48px rgba(0,0,0,0.4)}
+.casino-card-img{transition:transform 0.6s ease}
+.casino-card:hover .casino-card-img{transform:scale(1.05)}
+.review-panel{display:none}
+.review-panel.active{display:block}
+.no-scrollbar::-webkit-scrollbar{display:none}
+</style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+
+<!-- Responsible Gaming -->
+<div class="bg-surface-container-low text-on-surface-variant text-[10px] md:text-xs py-2 px-4 text-center font-label tracking-widest uppercase">
+Solo para mayores de 18 años. Jugá con responsabilidad. Línea de orientación al jugador: 0800-444-4000.
+</div>
+
+<!-- Nav -->
+<header class="fixed top-0 w-full z-50 bg-[#131313] bg-opacity-60 backdrop-blur-md shadow-2xl shadow-black/50">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-black tracking-tighter text-[#f2ca50] uppercase font-headline">FORTUNIA</a>
+<nav class="hidden md:flex items-center space-x-8 font-['Space_Grotesk'] font-bold tracking-tight uppercase text-sm">
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="index.html">CASINOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="bonos.html">BONOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="simulador.html">SIMULADOR</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="guias.html">GUÍAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors duration-300" href="noticias.html">NOTICIAS</a>
+<a class="text-[#f2ca50] border-b-2 border-[#f2ca50] pb-1" href="reviews.html">ANÁLISIS</a>
+</nav>
+<!-- Mobile Hamburger -->
+<button id="menuToggle" class="md:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5" onclick="document.getElementById(\'mobileMenu\').classList.toggle(\'hidden\')">
+<span class="block w-6 h-0.5 bg-[#f2ca50]"></span>
+<span class="block w-6 h-0.5 bg-[#f2ca50]"></span>
+<span class="block w-6 h-0.5 bg-[#f2ca50]"></span>
+</button>
+<button class="primary-gradient text-on-primary font-bold py-2 px-6 rounded-full hover:scale-105 active:scale-90 transition-transform shadow-lg shadow-primary/20 hidden md:block">LOGIN</button>
+</div>
+<div class="bg-[#1c1b1b] h-[1px] w-full"></div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="hidden fixed inset-0 z-[60] bg-[#131313]/95 backdrop-blur-lg pt-24 px-8">
+<button class="absolute top-6 right-8 text-[#f2ca50] text-3xl font-bold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">&times;</button>
+<nav class="flex flex-col items-center gap-8 font-['Space_Grotesk'] font-bold tracking-tight uppercase text-lg">
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="index.html">CASINOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="bonos.html">BONOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="simulador.html">SIMULADOR</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="guias.html">GUÍAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="noticias.html">NOTICIAS</a>
+<a class="text-[#f2ca50]" href="reviews.html">ANÁLISIS</a>
+<a class="primary-gradient text-on-primary font-bold py-3 px-10 rounded-full mt-4" href="#">LOGIN</a>
+</nav>
+</div>
+
+<main class="max-w-7xl mx-auto px-6 pt-32 pb-24">
+
+<!-- HERO -->
+<header class="text-center mb-16">
+<span class="text-[11px] font-label tracking-[0.3em] uppercase text-primary/70 font-bold mb-3 block">Análisis de Expertos</span>
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tight mb-5">Casino <em class="text-primary not-italic">Análisis</em></h1>
+<p class="text-on-surface-variant text-lg max-w-2xl mx-auto">Evaluaciones rigurosas y transparentes de los casinos más exclusivos del mercado. Seguridad, bonos y excelencia operativa.</p>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="hidden fixed inset-0 z-[60] bg-[#131313]/95 backdrop-blur-lg pt-24 px-8">
+<button class="absolute top-6 right-8 text-[#f2ca50] text-3xl font-bold" onclick="document.getElementById('mobileMenu').classList.add('hidden')">&times;</button>
+<nav class="flex flex-col items-center gap-8 font-['Space_Grotesk'] font-bold tracking-tight uppercase text-lg">
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="index.html">CASINOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="bonos.html">BONOS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="simulador.html">SIMULADOR</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="guias.html">GUÍAS</a>
+<a class="text-[#d0c5af] hover:text-[#f2ca50] transition-colors" href="noticias.html">NOTICIAS</a>
+<a class="text-[#f2ca50]" href="reviews.html">ANÁLISIS</a>
+<a class="primary-gradient text-on-primary font-bold py-3 px-10 rounded-full mt-4" href="#">LOGIN</a>
+</nav>
+</div>
+
+<!-- Filter Chips -->
+<section class="mb-14">
+<div class="flex items-center justify-center gap-3 overflow-x-auto no-scrollbar pb-4">
+<button class="review-filter active bg-secondary-fixed text-on-secondary-fixed px-8 py-2.5 rounded-full font-bold text-sm whitespace-nowrap transition-all" data-filter="todos">TODOS</button>
+<button class="review-filter bg-surface-container-highest text-on-surface-variant hover:text-primary px-8 py-2.5 rounded-full font-bold text-sm whitespace-nowrap transition-all" data-filter="populares">POPULARES</button>
+<button class="review-filter bg-surface-container-highest text-on-surface-variant hover:text-primary px-8 py-2.5 rounded-full font-bold text-sm whitespace-nowrap transition-all" data-filter="nuevos">NUEVOS</button>
+<button class="review-filter bg-surface-container-highest text-on-surface-variant hover:text-primary px-8 py-2.5 rounded-full font-bold text-sm whitespace-nowrap transition-all" data-filter="mejor-pagados">MEJOR PAGADOS</button>
+</div>
+</section>
+
+<!-- CASINO CARDS GRID -->
+<section id="casinoGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-24">
+
+<!-- BETANO -->
+<div class="casino-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10" data-rating="4.9" data-tags="populares,mejor-pagados" data-casino="betano">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#1a1510] to-[#0d0a06]">
+<img src="casino-betano.png" alt="Betano Casino" class="casino-card-img w-full h-full object-cover opacity-70" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-[#131313]/40 to-[#131313]/20"></div>
+<div class="absolute top-4 right-4 bg-[#131313]/80 backdrop-blur-sm rounded-lg px-2.5 py-1 flex items-center gap-1"><span class="text-primary text-xs">♥</span><span class="font-headline font-bold text-on-surface text-sm">4.9</span></div>
+<div class="absolute bottom-4 left-4 bg-[#131313]/90 backdrop-blur-sm rounded-lg px-3 py-1.5"><span class="font-headline font-bold text-primary text-sm tracking-tight">BETANO</span></div>
+</div>
+<div class="p-5">
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">Betano Casino</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">El mejor wagering del mercado en Mendoza (x3). Tres regiones, bonos sin depósito exclusivos y retiros rápidos vía Mercado Pago.</p>
+<div class="flex items-end justify-between">
+<div><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline block mb-1">Bono de bienvenida</span><span class="text-primary font-headline font-bold text-sm">100% hasta $300.000</span></div>
+<button onclick="openReview('betano')" class="border border-primary/40 text-primary font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/10 transition-all tracking-wide">VER ANÁLISIS</button>
+</div>
+</div>
+</div>
+
+<!-- BETSSON -->
+<div class="casino-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10" data-rating="4.8" data-tags="populares" data-casino="betsson">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#0f0d1a] to-[#08060f]">
+<img src="casino-betsson.png" alt="Betsson Casino" class="casino-card-img w-full h-full object-cover opacity-70" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-[#131313]/40 to-[#131313]/20"></div>
+<div class="absolute top-4 right-4 bg-[#131313]/80 backdrop-blur-sm rounded-lg px-2.5 py-1 flex items-center gap-1"><span class="text-primary text-xs">♥</span><span class="font-headline font-bold text-on-surface text-sm">4.8</span></div>
+<div class="absolute bottom-4 left-4 bg-[#131313]/90 backdrop-blur-sm rounded-lg px-3 py-1.5"><span class="font-headline font-bold text-primary text-sm tracking-tight">BETSSON</span></div>
+</div>
+<div class="p-5">
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">Betsson Casino</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Líder indiscutido en el mercado latino. +2.005 juegos, soporte 24/7, carreras de caballos en CABA y el único con licencia en Córdoba.</p>
+<div class="flex items-end justify-between">
+<div><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline block mb-1">Bono de bienvenida</span><span class="text-primary font-headline font-bold text-sm">100% hasta $350.000</span></div>
+<button onclick="openReview('betsson')" class="border border-primary/40 text-primary font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/10 transition-all tracking-wide">VER ANÁLISIS</button>
+</div>
+</div>
+</div>
+
+<!-- BET365 -->
+<div class="casino-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10" data-rating="4.7" data-tags="populares,mejor-pagados" data-casino="bet365">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#1a150a] to-[#0d0a05]">
+<img src="casino-bet365.png" alt="bet365 Casino" class="casino-card-img w-full h-full object-cover opacity-70" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-[#131313]/40 to-[#131313]/20"></div>
+<div class="absolute top-4 right-4 bg-[#131313]/80 backdrop-blur-sm rounded-lg px-2.5 py-1 flex items-center gap-1"><span class="text-primary text-xs">♥</span><span class="font-headline font-bold text-on-surface text-sm">4.7</span></div>
+<div class="absolute bottom-4 left-4 bg-[#131313]/90 backdrop-blur-sm rounded-lg px-3 py-1.5"><span class="font-headline font-bold text-primary text-sm tracking-tight">BET365</span></div>
+</div>
+<div class="p-5">
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">Bet365 Casino</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Estándar de oro global. Variedad infinita de juegos, poker, bingo, AstroPay y la seguridad de una de las marcas más longevas de la industria.</p>
+<div class="flex items-end justify-between">
+<div><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline block mb-1">Bono de bienvenida</span><span class="text-primary font-headline font-bold text-sm">100% hasta $100.000</span></div>
+<button onclick="openReview('bet365')" class="border border-primary/40 text-primary font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/10 transition-all tracking-wide">VER ANÁLISIS</button>
+</div>
+</div>
+</div>
+
+<!-- BETWARRIOR -->
+<div class="casino-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10" data-rating="4.5" data-tags="populares" data-casino="betwarrior">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#15100d] to-[#0a0806]">
+<img src="casino-betwarrior.png" alt="BetWarrior Casino" class="casino-card-img w-full h-full object-cover opacity-70" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-[#131313]/40 to-[#131313]/20"></div>
+<div class="absolute top-4 right-4 bg-[#131313]/80 backdrop-blur-sm rounded-lg px-2.5 py-1 flex items-center gap-1"><span class="text-primary text-xs">♥</span><span class="font-headline font-bold text-on-surface text-sm">4.5</span></div>
+<div class="absolute bottom-4 left-4 bg-[#131313]/90 backdrop-blur-sm rounded-lg px-3 py-1.5"><span class="font-headline font-bold text-primary text-sm tracking-tight">BETWARRIOR</span></div>
+</div>
+<div class="p-5">
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">BetWarrior Casino</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">La mayor cobertura provincial: 7 provincias. 16 proveedores de juegos, chat 24/7 y presencia donde otros no llegan.</p>
+<div class="flex items-end justify-between">
+<div><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline block mb-1">Bono de bienvenida</span><span class="text-primary font-headline font-bold text-sm">100% hasta $200.000</span></div>
+<button onclick="openReview('betwarrior')" class="border border-primary/40 text-primary font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/10 transition-all tracking-wide">VER ANÁLISIS</button>
+</div>
+</div>
+</div>
+
+<!-- CODERE -->
+<div class="casino-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10" data-rating="4.3" data-tags="populares" data-casino="codere">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#1a1810] to-[#0d0c06]">
+<img src="casino-codere.png" alt="Codere Casino" class="casino-card-img w-full h-full object-cover opacity-70" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-[#131313]/40 to-[#131313]/20"></div>
+<div class="absolute top-4 right-4 bg-[#131313]/80 backdrop-blur-sm rounded-lg px-2.5 py-1 flex items-center gap-1"><span class="text-primary text-xs">♥</span><span class="font-headline font-bold text-on-surface text-sm">4.3</span></div>
+<div class="absolute bottom-4 left-4 bg-[#131313]/90 backdrop-blur-sm rounded-lg px-3 py-1.5"><span class="font-headline font-bold text-primary text-sm tracking-tight">CODERE</span></div>
+</div>
+<div class="p-5">
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">Codere Online</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">La casa de apuestas oficial de los grandes. Sistema de lealtad robusto, 850 juegos y experiencia de marca internacional con raíces en España.</p>
+<div class="flex items-end justify-between">
+<div><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline block mb-1">Bono de bienvenida</span><span class="text-primary font-headline font-bold text-sm">$5.000 gratis + freebets</span></div>
+<button onclick="openReview('codere')" class="border border-primary/40 text-primary font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/10 transition-all tracking-wide">VER ANÁLISIS</button>
+</div>
+</div>
+</div>
+
+<!-- BPLAY -->
+<div class="casino-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10" data-rating="4.4" data-tags="nuevos,mejor-pagados" data-casino="bplay">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#10150d] to-[#060a08]">
+<img src="casino-bplay.png" alt="Bplay Casino" class="casino-card-img w-full h-full object-cover opacity-70" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-[#131313]/40 to-[#131313]/20"></div>
+<div class="absolute top-4 right-4 bg-[#131313]/80 backdrop-blur-sm rounded-lg px-2.5 py-1 flex items-center gap-1"><span class="text-primary text-xs">♥</span><span class="font-headline font-bold text-on-surface text-sm">4.4</span></div>
+<div class="absolute bottom-4 left-4 bg-[#131313]/90 backdrop-blur-sm rounded-lg px-3 py-1.5"><span class="font-headline font-bold text-primary text-sm tracking-tight">BPLAY</span></div>
+</div>
+<div class="p-5">
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">Bplay Casino</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Grupo Boldt con 7 provincias. Wagering x2.5 en CABA (de los más bajos), acepta MODO y Personal Pay. Fuerte presencia en Santa Fe y Entre Ríos.</p>
+<div class="flex items-end justify-between">
+<div><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline block mb-1">Bono de bienvenida</span><span class="text-primary font-headline font-bold text-sm">100% primer depósito</span></div>
+<button onclick="openReview('bplay')" class="border border-primary/40 text-primary font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/10 transition-all tracking-wide">VER ANÁLISIS</button>
+</div>
+</div>
+</div>
+
+<!-- EASYBET -->
+<div class="casino-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10" data-rating="4.2" data-tags="nuevos,mejor-pagados" data-casino="easybet">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#151010] to-[#0a0808]">
+<img src="casino-easybet.png" alt="EasyBet Casino" class="casino-card-img w-full h-full object-cover opacity-70" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-[#131313]/40 to-[#131313]/20"></div>
+<div class="absolute top-4 right-4 bg-[#131313]/80 backdrop-blur-sm rounded-lg px-2.5 py-1 flex items-center gap-1"><span class="text-primary text-xs">♥</span><span class="font-headline font-bold text-on-surface text-sm">4.2</span></div>
+<div class="absolute bottom-4 left-4 bg-[#131313]/90 backdrop-blur-sm rounded-lg px-3 py-1.5"><span class="font-headline font-bold text-primary text-sm tracking-tight">EASYBET</span></div>
+</div>
+<div class="p-5">
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">EasyBet Casino</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">El wagering más bajo del mercado: x1. Solo en PBA, pero si estás ahí es imbatible. Sistema de puntos GoS y depósito mínimo desde $200.</p>
+<div class="flex items-end justify-between">
+<div><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline block mb-1">Bono de bienvenida</span><span class="text-primary font-headline font-bold text-sm">Wagering x1 🔥</span></div>
+<button onclick="openReview('easybet')" class="border border-primary/40 text-primary font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/10 transition-all tracking-wide">VER ANÁLISIS</button>
+</div>
+</div>
+</div>
+
+<!-- CASINO CLUB -->
+<div class="casino-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10" data-rating="4.0" data-tags="nuevos" data-casino="casinoclub">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#100f15] to-[#08070a]">
+<img src="casino-casinoclub.png" alt="Casino Club" class="casino-card-img w-full h-full object-cover opacity-70" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-[#131313]/40 to-[#131313]/20"></div>
+<div class="absolute top-4 right-4 bg-[#131313]/80 backdrop-blur-sm rounded-lg px-2.5 py-1 flex items-center gap-1"><span class="text-primary text-xs">♥</span><span class="font-headline font-bold text-on-surface text-sm">4.0</span></div>
+<div class="absolute bottom-4 left-4 bg-[#131313]/90 backdrop-blur-sm rounded-lg px-3 py-1.5"><span class="font-headline font-bold text-primary text-sm tracking-tight">CASINO CLUB</span></div>
+</div>
+<div class="p-5">
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">Casino Club Online</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">El dueño de la Patagonia: 7 provincias únicas (Santa Cruz, Chubut, Tierra del Fuego, Río Negro, La Pampa, Misiones, Mendoza). Grupo Boldt con poker online.</p>
+<div class="flex items-end justify-between">
+<div><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline block mb-1">Bono de bienvenida</span><span class="text-primary font-headline font-bold text-sm">100% + torneos poker</span></div>
+<button onclick="openReview('casinoclub')" class="border border-primary/40 text-primary font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/10 transition-all tracking-wide">VER ANÁLISIS</button>
+</div>
+</div>
+</div>
+
+
+<!-- PLAYUZU -->
+<div class="casino-card bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10" data-rating="4.6" data-tags="nuevos,mejor-pagados" data-casino="playuzu">
+<div class="h-52 overflow-hidden relative bg-gradient-to-br from-[#0d1510] to-[#050a08]">
+<img src="casino-playuzu.png" alt="PlayUZU Casino" class="casino-card-img w-full h-full object-cover opacity-70" onerror="this.style.display='none'"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#131313] via-[#131313]/40 to-[#131313]/20"></div>
+<div class="absolute top-4 right-4 bg-[#131313]/80 backdrop-blur-sm rounded-lg px-2.5 py-1 flex items-center gap-1"><span class="text-primary text-xs">♥</span><span class="font-headline font-bold text-on-surface text-sm">4.6</span></div>
+<div class="absolute bottom-4 left-4 bg-[#131313]/90 backdrop-blur-sm rounded-lg px-3 py-1.5"><span class="font-headline font-bold text-secondary text-sm tracking-tight">PLAYUZU</span></div>
+</div>
+<div class="p-5">
+<h3 class="font-headline font-bold text-on-surface text-xl mb-2">PlayUZU Casino</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">El ÚNICO casino con wagering x0 en Argentina. Ganancias en efectivo real, retiro mínimo $0, cashback permanente. Solo CABA, pero imbatible en condiciones.</p>
+<div class="flex items-end justify-between">
+<div><span class="text-[10px] font-label tracking-[0.15em] uppercase text-outline block mb-1">Bono de bienvenida</span><span class="text-secondary font-headline font-bold text-sm">50 Giros · Wagering x0 🔥</span></div>
+<button onclick="openReview('playuzu')" class="border border-primary/40 text-primary font-bold text-xs px-4 py-2 rounded-lg hover:bg-primary/10 transition-all tracking-wide">VER ANÁLISIS</button>
+</div>
+</div>
+</div>
+
+</section>
+
+<!-- OPINIONES DE LA GENTE -->
+<section class="mb-24">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+<div>
+<h2 class="font-headline text-3xl md:text-4xl font-bold tracking-tight italic mb-2">Opiniones de la Gente</h2>
+<p class="text-on-surface-variant text-sm">La comunidad de Fortunia comparte sus experiencias reales en los salones privados digitales.</p>
+</div>
+<button class="flex items-center gap-2 border border-primary/40 text-primary font-bold text-sm px-6 py-2.5 rounded-lg hover:bg-primary/10 transition-all whitespace-nowrap"><span class="material-symbols-outlined text-lg">edit</span> ESCRIBIR UNA RESEÑA</button>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+
+<div class="bg-surface-container border border-outline-variant/15 rounded-2xl p-5">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-full bg-[#4ae183]/20 flex items-center justify-center font-headline font-bold text-[#4ae183] text-sm">JD</div>
+<div><p class="font-bold text-on-surface text-sm">Julián D.</p><div class="flex gap-0.5"><span class="text-primary text-xs">★★★★★</span></div></div>
+</div>
+<p class="text-on-surface-variant text-sm italic leading-relaxed">"Excelente atención en Betsson. Tuve un problema con un bono y el chat en vivo lo resolvió en 5 minutos. Recomiendo."</p>
+</div>
+
+<div class="bg-surface-container border border-outline-variant/15 rounded-2xl p-5">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-full bg-[#a3d3ff]/20 flex items-center justify-center font-headline font-bold text-[#a3d3ff] text-sm">MP</div>
+<div><p class="font-bold text-on-surface text-sm">Marta P.</p><div class="flex gap-0.5"><span class="text-primary text-xs">★★★★★</span></div></div>
+</div>
+<p class="text-on-surface-variant text-sm italic leading-relaxed">"Codere tiene la mejor app para iPhone. Muy limpia y no se tilda cuando hay muchos eventos en vivo."</p>
+</div>
+
+<div class="bg-surface-container border border-outline-variant/15 rounded-2xl p-5">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-full bg-[#f2ca50]/20 flex items-center justify-center font-headline font-bold text-[#f2ca50] text-sm">RL</div>
+<div><p class="font-bold text-on-surface text-sm">Ricardo L.</p><div class="flex gap-0.5"><span class="text-primary text-xs">★★★★★</span></div></div>
+</div>
+<p class="text-on-surface-variant text-sm italic leading-relaxed">"Los retiros de Bet365 son inmediatos si usás Skrill o Neteller. La transparencia que manejan es otro nivel."</p>
+</div>
+
+<div class="bg-surface-container border border-outline-variant/15 rounded-2xl p-5">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-full bg-[#ffb4ab]/20 flex items-center justify-center font-headline font-bold text-[#ffb4ab] text-sm">SA</div>
+<div><p class="font-bold text-on-surface text-sm">Santi A.</p><div class="flex gap-0.5"><span class="text-primary text-xs">★★★★</span><span class="text-outline text-xs">★</span></div></div>
+</div>
+<p class="text-on-surface-variant text-sm italic leading-relaxed">"Buenos juegos, pero me gustaría ver más mesas de Poker en vivo en los fines de semana."</p>
+</div>
+
+</div>
+</section>
+
+
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-16">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-2 md:grid-cols-4 gap-12">
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Secciones</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Casinos</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="bonos.html">Bonos</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="simulador.html">Simulador</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="guias.html">Guías</a></li></ul></div>
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Casinos</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">Betano</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">bet365</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">Betsson</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">BetWarrior</a></li></ul></div>
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Herramientas</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="simulador.html">Simulador Wagering</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="noticias.html">Noticias</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="reviews.html">Análisis</a></li></ul></div>
+<div><h4 class="text-on-surface font-bold text-sm mb-4">Provincias</h4><ul class="space-y-3"><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Buenos Aires</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">CABA</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Córdoba</a></li><li><a class="text-neutral-500 text-sm hover:text-neutral-200" href="index.html">Mendoza</a></li></ul></div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-white/5 flex flex-col items-center gap-4">
+<span class="text-xs text-neutral-400 font-headline font-bold tracking-wider uppercase">FORTUNIA</span>
+<p class="text-[11px] text-neutral-600 max-w-lg text-center leading-relaxed">Este sitio es informativo. No operamos ni promovemos apuestas. Solo listamos casinos con licencia .bet.ar verificada. El juego puede ser adictivo.</p>
+<span class="text-[10px] text-neutral-600 font-label tracking-widest uppercase">0800-444-4000 · Línea de Orientación al Jugador</span>
+</div>
+</footer>
+
+<!-- Mobile Nav -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 h-16 md:hidden bg-[#1c1b1b] shadow-[0_-4px_24px_rgba(0,0,0,0.5)] rounded-t-2xl">
+
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="index.html"><span class="material-symbols-outlined">casino</span><span class="text-[10px] font-semibold uppercase">Casinos</span></a>
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="bonos.html"><span class="material-symbols-outlined">redeem</span><span class="text-[10px] font-semibold uppercase">Bonos</span></a>
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="simulador.html"><span class="material-symbols-outlined">calculate</span><span class="text-[10px] font-semibold uppercase">Simulador</span></a>
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="guias.html"><span class="material-symbols-outlined">menu_book</span><span class="text-[10px] font-semibold uppercase">Guías</span></a>
+<a class="flex flex-col items-center justify-center text-[#d0c5af] px-3 py-1.5" href="noticias.html"><span class="material-symbols-outlined">newspaper</span><span class="text-[10px] font-semibold uppercase">Noticias</span></a>
+</nav>
+
+<!-- Bottom padding for mobile nav -->
+<div class="h-16 md:hidden"></div>
+
+
+
+
+<!-- Scripts -->
+<script>
+// Filter chips
+document.querySelectorAll('.review-filter').forEach(chip => {
+  chip.addEventListener('click', () => {
+    document.querySelectorAll('.review-filter').forEach(c => {
+      c.classList.remove('bg-secondary-fixed','text-on-secondary-fixed','active');
+      c.classList.add('bg-surface-container-highest','text-on-surface-variant');
+    });
+    chip.classList.remove('bg-surface-container-highest','text-on-surface-variant');
+    chip.classList.add('bg-secondary-fixed','text-on-secondary-fixed','active');
+
+    const filter = chip.dataset.filter;
+    document.querySelectorAll('.casino-card').forEach(card => {
+      if(filter === 'todos') { card.style.display = ''; }
+      else {
+        const tags = card.dataset.tags || '';
+        card.style.display = tags.includes(filter) ? '' : 'none';
+      }
+    });
+  });
+});
+
+// Open review (placeholder - will link to individual pages in Next.js)
+function openReview(casino) {
+  alert('El análisis individual de ' + casino.charAt(0).toUpperCase() + casino.slice(1) + ' se abrirá como página dedicada en la versión Next.js del sitio. Por ahora, toda la info está en la página de Casinos (Home).');
+}
+</script>
+</body>
+</html>
